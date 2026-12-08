@@ -523,7 +523,7 @@ class GCode:
                     if z is not None: current_z = z
 
                 elif line.command == "G28":
-                    home_all = not any([line.x, line.y, line.z])
+                    home_all = all(v is None for v in (line.x, line.y, line.z))
                     if home_all or line.x is not None:
                         offset_x = 0
                         current_x = self.home_x
