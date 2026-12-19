@@ -16,7 +16,7 @@
 # Copyright 2017 Rock Storm <rockstorm@gmx.com>
 
 import wx
-from printrun.gui.widgets import get_space
+from printrun.gui.widgets import get_space, localize_button
 from printrun.utils import install_locale
 install_locale('pronterface')
 # Set up Internationalization using gettext
@@ -56,12 +56,12 @@ class SpoolManagerMainWindow(wx.Frame):
         self.spool_list = SpoolListView(self.panel, self.spool_manager)
 
         # Generate the buttons
-        self.panel.new_button = wx.Button(self.panel, wx.ID_ADD)
+        self.panel.new_button = localize_button(wx.Button(self.panel, wx.ID_ADD))
         self.panel.new_button.SetToolTip(_("Add a new spool"))
-        self.panel.edit_button = wx.Button(self.panel, wx.ID_EDIT)
+        self.panel.edit_button = localize_button(wx.Button(self.panel, wx.ID_EDIT))
         self.panel.edit_button.SetToolTip(_("Edit the selected spool"))
         self.panel.edit_button.Disable()
-        self.panel.delete_button = wx.Button(self.panel, wx.ID_DELETE)
+        self.panel.delete_button = localize_button(wx.Button(self.panel, wx.ID_DELETE))
         self.panel.delete_button.SetToolTip(_("Delete the selected spool"))
         self.panel.delete_button.Disable()
 
@@ -71,7 +71,7 @@ class SpoolManagerMainWindow(wx.Frame):
         statusfont.MakeSmaller()
         self.statusbar.SetFont(statusfont)
 
-        self.close_button = wx.Button(self.panel, wx.ID_CLOSE)
+        self.close_button = localize_button(wx.Button(self.panel, wx.ID_CLOSE))
         self.bottom_button_sizer = wx.BoxSizer(wx.HORIZONTAL)
         self.bottom_button_sizer.Add(self.statusbar, 1, wx.ALIGN_CENTER_VERTICAL)
         self.bottom_button_sizer.Add(self.close_button, 0, wx.ALIGN_CENTER_VERTICAL)
@@ -431,8 +431,8 @@ class SpoolManagerAddWindow(wx.Dialog):
         self.length_dialog.Bind(wx.EVT_TEXT, self.calculateWeight)
 
         # Generate the bottom buttons
-        self.add_button = wx.Button(self, wx.ID_ADD)
-        self.cancel_button = wx.Button(self, wx.ID_CANCEL)
+        self.add_button = localize_button(wx.Button(self, wx.ID_ADD))
+        self.cancel_button = localize_button(wx.Button(self, wx.ID_CANCEL))
 
         # "Program" the bottom buttons
         self.add_button.Bind(wx.EVT_BUTTON, self.onClickAdd)
@@ -607,8 +607,8 @@ class SpoolManagerEditWindow(wx.Dialog):
         self.plus3_button.Bind(wx.EVT_BUTTON, self.changeLength)
 
         # Generate the bottom buttons
-        self.save_button = wx.Button(self, wx.ID_SAVE)
-        self.cancel_button = wx.Button(self, wx.ID_CANCEL)
+        self.save_button = localize_button(wx.Button(self, wx.ID_SAVE))
+        self.cancel_button = localize_button(wx.Button(self, wx.ID_CANCEL))
 
         # "Program" the bottom buttons
         self.save_button.Bind(wx.EVT_BUTTON, self.onClickSave)
