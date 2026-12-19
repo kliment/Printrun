@@ -51,6 +51,16 @@ msgstr ""
 msgid "G-Code Plate Builder"
 msgstr "G-Code -ի հարթեցում"
 
+#: printrun\gcodeplater.py:104
+msgid ""
+"3D visualisation failed to open.\n"
+"2D visualisation is unfortunately not yet implemented.\n"
+"Click 'OK' to exit."
+msgstr ""
+"Չհաջողվեց բացել եռաչափ տեսքը։\n"
+"Երկչափ տեսքը դեռ հասանելի չէ։\n"
+"Դուրս գալու համար սեղմեք «OK»։"
+
 #: printrun\gcodeplater.py:207 printrun\gcodeplater.py:248
 msgid "Exported merged G-Codes to %s"
 msgstr "Արտահանված G-Code-ը վերածել %-ի"
@@ -193,6 +203,10 @@ msgstr "Նշել Տաքացվող հարթակի Ջերմաստիճանը"
 msgid "Switch Heated Bed On"
 msgstr "Միացնել հարթակը տաքացումը"
 
+#: printrun\gui\controls.py:169
+msgid "user"
+msgstr "ձեռքով"
+
 #: printrun\gui\controls.py:177
 msgid "Print speed:"
 msgstr "Տպիչի արագ.՝"
@@ -284,6 +298,38 @@ msgstr "Սահմանել Առավելագույն Արագություն Z առ�
 #: printrun\gui\graph.py:27
 msgid "Temperature graph"
 msgstr "Ջերմաստիճանի գծապատկեր"
+
+#: printrun\gui\graph.py:172
+msgid "Graph offline"
+msgstr "Գծապատկերն անջատված է"
+
+#: printrun\gui\graph.py:310
+msgid "Fan"
+msgstr "Օդափոխիչ"
+
+#: printrun\gui\graph.py:314
+msgid "Bed"
+msgstr "Հատակ"
+
+#: printrun\gui\graph.py:318
+msgid "Bed Target"
+msgstr "Հատակ (տրված)"
+
+#: printrun\gui\graph.py:322
+msgid "Ex0"
+msgstr "Ա0"
+
+#: printrun\gui\graph.py:326
+msgid "Ex0 Target"
+msgstr "Ա0 (տրված)"
+
+#: printrun\gui\graph.py:330
+msgid "Ex1"
+msgstr "Ա1"
+
+#: printrun\gui\graph.py:334
+msgid "Ex1 Target"
+msgstr "Ա1 (տրված)"
 
 #: printrun\gui\log.py:32
 msgid ""
@@ -407,11 +453,28 @@ msgstr ""
 "Սեղմել այստեղ ուսումնասիրելու / խմբագրելու\n"
 "բեռնված նիշքի շերտերը"
 
+#: printrun\gui\widgets.py:61
+msgid "Add"
+msgstr "Ավելացնել"
+
+#: printrun\gui\widgets.py:61
+msgid "Save"
+msgstr "Պահել"
+
 #: printrun\gui\widgets.py:72
 #, fuzzy
 #| msgid "Find"
 msgid "Find..."
 msgstr "Փնտրել"
+
+#: printrun\gui\widgets.py:82
+#, python-format
+msgid "Macro %s"
+msgstr "Մակրոս %s"
+
+#: printrun\gui\widgets.py:155
+msgid "Info!"
+msgstr "Տեղեկություն"
 
 #: printrun\gui\widgets.py:182
 #, fuzzy
@@ -608,6 +671,10 @@ msgstr ""
 msgid "Auto Arrange"
 msgstr "Ավտոմատ դասակարգում"
 
+#: printrun\objectplater.py:57
+msgid "Models"
+msgstr "Մոդելներ"
+
 #: printrun\objectplater.py:59
 #, fuzzy
 #| msgid "Clear"
@@ -629,6 +696,10 @@ msgstr "Կպնել Z = 0 - ին"
 #| msgid "Put at center"
 msgid "Put at Center"
 msgstr "Դնել կենտրոնի վրա"
+
+#: printrun\objectplater.py:80
+msgid "Selection"
+msgstr "Ընտրություն"
 
 #: printrun\objectplater.py:80
 msgid "Delete"
@@ -2181,6 +2252,14 @@ msgstr "Վերբեռնել SD "
 msgid "SD Print"
 msgstr "Տպել SD-ից"
 
+#: printrun\pronterface.py:667
+msgid ""
+"Mousewheel zooms the display\n"
+"Shift / Mousewheel scrolls layers"
+msgstr ""
+"Մկնիկի անիվով փոխեք մասշտաբը\n"
+"Սեղմած պահեք Shift-ը և պտտեք անիվը՝ շերտերը թերթելու համար"
+
 #: printrun\pronterface.py:696
 msgid ""
 "Manual move outside of the build volume prevented (see the \"Clamp manual "
@@ -3259,6 +3338,10 @@ msgstr "Լռելայն ՝"
 #: printrun\settings.py:40
 msgid "(Control-doubleclick to reset to default value)"
 msgstr "(կրկնակի սեղմել Ctrl` լռելայն արժեքները գործադրելու համար )"
+
+#: printrun\settings.py:145
+msgid "Browse"
+msgstr "Ընտրել"
 
 #: printrun\settings.py:160
 msgid "Choose Directory..."
