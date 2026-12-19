@@ -1,0 +1,3397 @@
+# Russian translation for Printrun.
+# Distributed under the same license as Printrun (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: Printrun\n"
+"POT-Creation-Date: 2025-02-18 14:11+0100\n"
+"PO-Revision-Date: 2026-12-19 21:13+0300\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: printrun\excluder.py:26
+msgid "Print Excluder"
+msgstr "Исключение областей печати"
+
+#: printrun\excluder.py:30 printrun\excluder.py:32
+msgid "Reset Selection"
+msgstr "Сбросить выделение"
+
+#: printrun\excluder.py:39
+msgid "Draw rectangles where print instructions should be ignored."
+msgstr ""
+"Выделите прямоугольниками области, в которых нужно пропустить команды "
+"печати."
+
+#: printrun\excluder.py:40
+msgid ""
+"\n"
+"Excluder always affects all layers, layer setting is disregarded."
+msgstr ""
+"\n"
+"Исключение действует на все слои независимо от выбранного слоя."
+
+#: printrun\gcodeplater.py:79
+msgid "GCODE files"
+msgstr "Файлы G-кода"
+
+#: printrun\gcodeplater.py:97
+msgid "G-Code Plate Builder"
+msgstr "Компоновка G-кода на столе"
+
+#: printrun\gcodeplater.py:207 printrun\gcodeplater.py:248
+msgid "Exported merged G-Codes to %s"
+msgstr "Объединённый G-код сохранён в %s"
+
+#: printrun\gcview.py:109
+msgid "Invalid layer for injection"
+msgstr "Недопустимый слой для вставки"
+
+#: printrun\gcview.py:117
+msgid "Invalid layer for edition"
+msgstr "Недопустимый слой для редактирования"
+
+#: printrun\gcview.py:443
+msgid "Fit to view"
+msgstr "Вписать в окно"
+
+#: printrun\gcview.py:444
+msgid "Fit to view [F]"
+msgstr "Вписать в окно [F]"
+
+#: printrun\gcview.py:444
+msgid "Fit view to display entire print"
+msgstr "Показать всю модель в окне"
+
+#: printrun\gcview.py:456
+msgid "Click [Mouse-Right] to move the view, click [Mouse-Left] to pan the view, scroll with [Mouse Wheel] to zoom, and scroll with [Shift]+[Mouse Wheel] to change the layer."
+msgstr ""
+"Перемещение вида — правая кнопка мыши, панорамирование — левая, масштаб — "
+"колесо мыши, смена слоя — Shift и колесо мыши."
+
+#: printrun\gcview.py:481
+msgid "Layer %d: %s Z = %.03f mm"
+msgstr "Слой %d: %s Z = %.03f мм"
+
+#: printrun\gcview.py:483 printrun\gcview.py:515
+msgid "Last layer: Object complete"
+msgstr "Последний слой. Модель готова"
+
+#: printrun\gcview.py:495
+msgid "G-Code Viewer: Can't process slider. Please wait until model is loaded completely."
+msgstr ""
+"Просмотр G-кода. Ползунок станет доступен после полной загрузки модели."
+
+#: printrun\gcview.py:527 printrun\gui\viz.py:101 printrun\gviz.py:82
+msgid "G-Code Viewer"
+msgstr "Просмотр G-кода"
+
+#: printrun\gl\panel.py:173
+msgid "OpenGL failed, disabling it:"
+msgstr "Ошибка OpenGL. OpenGL отключён:"
+
+#: printrun\gui\__init__.py:23 printrun\pronterface.py:49
+msgid "WX >= 4 is not installed. This program requires WX >= 4 to run."
+msgstr "Для запуска программы требуется wxPython версии 4 или новее."
+
+#: printrun\gui\__init__.py:185
+msgid "Commands"
+msgstr "Команды"
+
+#: printrun\gui\__init__.py:186
+msgid "Status"
+msgstr "Состояние"
+
+#: printrun\gui\__init__.py:187 printrun\pronterface.py:274
+#: printrun\pronterface.py:613
+msgid "Tabbed with platers"
+msgstr "Вкладки с компоновщиками"
+
+#: printrun\gui\__init__.py:203 printrun\pronterface.py:816
+msgid "Plater"
+msgstr "Компоновка моделей"
+
+#: printrun\gui\__init__.py:204 printrun\pronterface.py:817
+msgid "G-Code Plater"
+msgstr "Компоновка G-кода"
+
+#: printrun\gui\controls.py:32
+msgid "[J]og controls. (Shift)+TAB ESC Shift/Ctrl+(arrows PgUp/PgDn)"
+msgstr ""
+"Ручное перемещение [J]. (Shift)+Tab, Esc, Shift/Ctrl + стрелки или PgUp/PgDn"
+
+#: printrun\gui\controls.py:131
+msgid "Heat:"
+msgstr "Сопло:"
+
+#: printrun\gui\controls.py:133
+msgid "Switch Hotend Off"
+msgstr "Выключить нагрев сопла"
+
+#: printrun\gui\controls.py:133 printrun\gui\controls.py:149
+#: printrun\gui\toolbar.py:86
+msgid "Off"
+msgstr "Выкл"
+
+#: printrun\gui\controls.py:138
+msgid "Select Temperature for [H]otend"
+msgstr "Температура сопла [H]"
+
+#: printrun\gui\controls.py:142
+msgid "Switch Hotend On"
+msgstr "Включить нагрев сопла"
+
+#: printrun\gui\controls.py:142 printrun\gui\controls.py:158
+#: printrun\gui\controls.py:191 printrun\gui\controls.py:225
+msgid "Set"
+msgstr "ОК"
+
+#: printrun\gui\controls.py:147 printrun\gui\controls.py:250
+msgid "Bed:"
+msgstr "Стол:"
+
+#: printrun\gui\controls.py:149
+msgid "Switch Heated Bed Off"
+msgstr "Выключить нагрев стола"
+
+#: printrun\gui\controls.py:154
+msgid "Select Temperature for Heated [B]ed"
+msgstr "Температура стола [B]"
+
+#: printrun\gui\controls.py:158
+msgid "Switch Heated Bed On"
+msgstr "Включить нагрев стола"
+
+#: printrun\gui\controls.py:177
+msgid "Print speed:"
+msgstr "Скорость:"
+
+#: printrun\gui\controls.py:185 printrun\gui\controls.py:219
+msgid "%"
+msgstr "%"
+
+#: printrun\gui\controls.py:191
+msgid "Set print speed factor"
+msgstr "Задать коэффициент скорости печати"
+
+#: printrun\gui\controls.py:212
+msgid "Print flow:"
+msgstr "Поток:"
+
+#: printrun\gui\controls.py:225
+msgid "Set print flow factor"
+msgstr "Задать коэффициент подачи пластика"
+
+#: printrun\gui\controls.py:246
+msgid "Heater:"
+msgstr "Сопло:"
+
+#: printrun\gui\controls.py:307 printrun\spoolmanager\spoolmanager_gui.py:404
+msgid "Length:"
+msgstr "Длина:"
+
+#: printrun\gui\controls.py:309
+msgid "mm"
+msgstr "мм"
+
+#: printrun\gui\controls.py:309
+msgid "mm @"
+msgstr "мм при"
+
+#: printrun\gui\controls.py:311
+msgid "Amount to Extrude or Retract (mm)"
+msgstr "Длина подачи или отката пластика (мм)"
+
+#: printrun\gui\controls.py:316
+msgid "Extrude / Retract speed (mm/min)"
+msgstr "Скорость подачи или отката пластика (мм/мин)"
+
+#: printrun\gui\controls.py:321
+msgid "Speed:"
+msgstr "Скорость:"
+
+#: printrun\gui\controls.py:322
+msgid ""
+"mm/\n"
+"min"
+msgstr ""
+"мм/\n"
+"мин"
+
+#: printrun\gui\controls.py:333
+msgid "Tool:"
+msgstr "Инстр.:"
+
+#: printrun\gui\controls.py:336
+msgid "Click to switch current extruder"
+msgstr "Сменить активный экструдер"
+
+#: printrun\gui\controls.py:353
+msgid "Select current extruder"
+msgstr "Выбрать активный экструдер"
+
+#: printrun\gui\controls.py:414
+msgid "Set Maximum Speed for X & Y axes (mm/min)"
+msgstr "Максимальная скорость по осям X и Y (мм/мин)"
+
+#: printrun\gui\controls.py:415
+msgid "XY:"
+msgstr "XY:"
+
+#: printrun\gui\controls.py:417
+msgid "mm/min Z:"
+msgstr "мм/мин Z:"
+
+#: printrun\gui\controls.py:419
+msgid "Set Maximum Speed for Z axis (mm/min)"
+msgstr "Максимальная скорость по оси Z (мм/мин)"
+
+#: printrun\gui\graph.py:27
+msgid "Temperature graph"
+msgstr "График температур"
+
+#: printrun\gui\log.py:32
+msgid ""
+"Send commands to printer\n"
+"(Type 'help' for simple\n"
+"help function)"
+msgstr ""
+"Отправка команд принтеру\n"
+"Для краткой справки\n"
+"введите help"
+
+#: printrun\gui\log.py:33
+msgid "Command to send"
+msgstr "Команда для отправки"
+
+#: printrun\gui\log.py:46
+msgid "Send"
+msgstr "Отправить"
+
+#: printrun\gui\log.py:46
+msgid "Send Command to Printer"
+msgstr "Отправить команду принтеру"
+
+#: printrun\gui\toolbar.py:23
+msgid "Lock"
+msgstr "Блокировка"
+
+#: printrun\gui\toolbar.py:25
+msgid "Lock graphical interface"
+msgstr "Заблокировать интерфейс"
+
+#: printrun\gui\toolbar.py:32
+msgid ""
+"Communication Settings\n"
+"Click to rescan ports"
+msgstr ""
+"Параметры связи\n"
+"Нажмите, чтобы обновить список портов"
+
+#: printrun\gui\toolbar.py:32
+msgid "Port"
+msgstr "Порт"
+
+#: printrun\gui\toolbar.py:37
+msgid "Select Port Printer is connected to"
+msgstr "Порт, к которому подключён принтер"
+
+#: printrun\gui\toolbar.py:46
+msgid "Select Baud rate for printer communication"
+msgstr "Скорость связи с принтером (бод)"
+
+#: printrun\gui\toolbar.py:56 printrun\pronterface.py:1364
+msgid "&Connect"
+msgstr "Под&ключить"
+
+#: printrun\gui\toolbar.py:56 printrun\pronterface.py:1365
+msgid "Connect to the printer"
+msgstr "Подключиться к принтеру"
+
+#: printrun\gui\toolbar.py:62
+msgid "Reset the printer"
+msgstr "Перезагрузить контроллер принтера"
+
+#: printrun\gui\toolbar.py:62 printrun\projectlayer.py:599
+msgid "Reset"
+msgstr "Сброс"
+
+#: printrun\gui\toolbar.py:70
+msgid "Load a 3D model file"
+msgstr "Открыть файл 3D-модели"
+
+#: printrun\gui\toolbar.py:70 printrun\pronterface.py:1572
+msgid "Load file"
+msgstr "Открыть"
+
+#: printrun\gui\toolbar.py:71
+msgid "SD"
+msgstr "SD"
+
+#: printrun\gui\toolbar.py:71
+msgid "SD Card Printing"
+msgstr "Печать с SD-карты"
+
+#: printrun\gui\toolbar.py:75
+msgid "Print"
+msgstr "Печать"
+
+#: printrun\gui\toolbar.py:75
+msgid "Start Printing Loaded File"
+msgstr "Начать печать загруженного файла"
+
+#: printrun\gui\toolbar.py:81
+msgid "Pause Current Print"
+msgstr "Приостановить текущую печать"
+
+#: printrun\gui\toolbar.py:81 printrun\projectlayer.py:1147
+msgid "Pause"
+msgstr "Пауза"
+
+#: printrun\gui\toolbar.py:86
+msgid "Turn printer off"
+msgstr "Выключить принтер"
+
+#: printrun\gui\viz.py:81 printrun\gui\viz.py:112
+msgid ""
+"3D view mode requested, but we failed to initialize it.\n"
+msgstr "Не удалось включить режим 3D-просмотра.\n"
+
+#: printrun\gui\viz.py:82 printrun\gui\viz.py:113
+msgid ""
+"Falling back to 2D view, and here is the backtrace:\n"
+msgstr "Переход к 2D-просмотру. Подробности ошибки:\n"
+
+#: printrun\gui\viz.py:91
+msgid ""
+"Click to examine / edit\n"
+"  layers of loaded file"
+msgstr ""
+"Просмотр и редактирование\n"
+"слоёв загруженного файла"
+
+#: printrun\gui\widgets.py:72
+msgid "Find..."
+msgstr "Найти..."
+
+#: printrun\gui\widgets.py:182
+msgid "No content to search."
+msgstr "Нет текста для поиска."
+
+#: printrun\gui\widgets.py:192
+msgid "Find and Replace..."
+msgstr "Найти и заменить..."
+
+#: printrun\gui\widgets.py:281 printrun\gui\widgets.py:368
+msgid "No matches"
+msgstr "Совпадений нет"
+
+#: printrun\gui\widgets.py:303
+msgid "Replaced {} matches"
+msgstr "Заменено совпадений: {}"
+
+#: printrun\gui\widgets.py:400
+msgid "Match {} out of {}"
+msgstr "Совпадение {} из {}"
+
+#: printrun\gui\widgets.py:437
+msgid "Printer Settings"
+msgstr "Принтер"
+
+#: printrun\gui\widgets.py:438
+msgid "User Interface"
+msgstr "Интерфейс"
+
+#: printrun\gui\widgets.py:439
+msgid "Viewer"
+msgstr "Просмотр"
+
+#: printrun\gui\widgets.py:440
+msgid "Colors"
+msgstr "Цвета"
+
+#: printrun\gui\widgets.py:441
+msgid "External Commands"
+msgstr "Внешние команды"
+
+#: printrun\gui\widgets.py:446
+msgid "Edit Settings"
+msgstr "Настройки"
+
+#: printrun\gui\widgets.py:527
+msgid "Custom Button"
+msgstr "Своя кнопка"
+
+#: printrun\gui\widgets.py:534
+msgid "Button Title:"
+msgstr "Текст кнопки:"
+
+#: printrun\gui\widgets.py:540
+msgid "Colour:"
+msgstr "Цвет:"
+
+#: printrun\gui\widgets.py:550
+msgid "Type short commands directly, enter a name for a new macro or select an existing macro from the list."
+msgstr ""
+"Введите короткую команду, задайте имя нового макроса или выберите "
+"существующий макрос из списка."
+
+#: printrun\gui\widgets.py:551
+msgid "Command:"
+msgstr "Команда:"
+
+#: printrun\gui\widgets.py:563
+msgid "Create a new macro or edit an existing one."
+msgstr "Создать или изменить макрос."
+
+#: printrun\gviz.py:33
+msgid "Layer number and Z position show here when you scroll"
+msgstr "При прокрутке здесь появятся номер слоя и координата Z"
+
+#: printrun\gviz.py:54
+msgid "Zoom Out [-]"
+msgstr "Уменьшить [-]"
+
+#: printrun\gviz.py:55
+msgid "Zoom In [+]"
+msgstr "Увеличить [+]"
+
+#: printrun\gviz.py:56
+msgid "Reset View"
+msgstr "Сбросить вид"
+
+#: printrun\gviz.py:57
+msgid "Reset View [R]"
+msgstr "Сбросить вид [R]"
+
+#: printrun\gviz.py:59
+msgid "Move Down a Layer [D]"
+msgstr "На слой ниже [D]"
+
+#: printrun\gviz.py:60
+msgid "Move Up a Layer [U]"
+msgstr "На слой выше [U]"
+
+#: printrun\gviz.py:62
+msgid "Inject"
+msgstr "Вставка"
+
+#: printrun\gviz.py:63
+msgid "Inject G-Code"
+msgstr "Вставить G-код"
+
+#: printrun\gviz.py:63
+msgid "Insert code at the beginning of this layer"
+msgstr "Вставить код в начало этого слоя"
+
+#: printrun\gviz.py:64
+msgid "Edit"
+msgstr "Правка"
+
+#: printrun\gviz.py:65
+msgid "Edit Layer"
+msgstr "Изменить слой"
+
+#: printrun\gviz.py:65
+msgid "Edit the G-Code of this layer"
+msgstr "Изменить G-код этого слоя"
+
+#: printrun\gviz.py:68
+msgid "Close"
+msgstr "Закрыть"
+
+#: printrun\gviz.py:69
+msgid "Close Window"
+msgstr "Закрыть окно"
+
+#: printrun\gviz.py:89
+msgid "Click [Mouse-Right] to move the view, click [Mouse-Left]to pan the view, scroll with [Mouse Wheel] to zoom, and scroll with [Shift]+[Mouse Wheel] to change the layer."
+msgstr ""
+"Перемещение вида — правая кнопка мыши, панорамирование — левая, масштаб — "
+"колесо мыши, смена слоя — Shift и колесо мыши."
+
+#: printrun\gviz.py:128 printrun\gviz.py:278 printrun\gviz.py:287
+msgid "Layer %d: Z = %.03f mm"
+msgstr "Слой %d: Z = %.03f мм"
+
+#: printrun\injectgcode.py:27
+msgid "Inject G-Code at layer %d (Z = %.03f)"
+msgstr "Вставка G-кода в слой %d (Z = %.03f)"
+
+#: printrun\injectgcode.py:35
+msgid "Edit G-Code of layer %d (Z = %.03f)"
+msgstr "Правка G-кода слоя %d (Z = %.03f)"
+
+#: printrun\injectgcode.py:40
+msgid "Successfully injected %d lines at beginning of layer %d"
+msgstr "Вставлено строк: %d. Слой: %d, начало"
+
+#: printrun\injectgcode.py:45
+msgid "Successfully edited layer %d (which now contains %d lines)"
+msgstr "Слой %d изменён. Теперь в нём строк: %d"
+
+#: printrun\objectplater.py:47
+msgid "+ Add Model"
+msgstr "+ Добавить модель"
+
+#: printrun\objectplater.py:54
+msgid "Auto Arrange"
+msgstr "Разместить автоматически"
+
+#: printrun\objectplater.py:59
+msgid "Clear All"
+msgstr "Очистить всё"
+
+#: printrun\objectplater.py:63
+msgid "Export"
+msgstr "Экспорт"
+
+#: printrun\objectplater.py:70
+msgid "Snap to Zero"
+msgstr "Опустить на стол"
+
+#: printrun\objectplater.py:75
+msgid "Put at Center"
+msgstr "По центру"
+
+#: printrun\objectplater.py:80
+msgid "Delete"
+msgstr "Удалить"
+
+#: printrun\objectplater.py:90
+msgid "Cutting Tool"
+msgstr "Разрезание модели"
+
+#: printrun\objectplater.py:93
+msgid "+X"
+msgstr "+X"
+
+#: printrun\objectplater.py:96
+msgid "+Y"
+msgstr "+Y"
+
+#: printrun\objectplater.py:99
+msgid "+Z"
+msgstr "+Z"
+
+#: printrun\objectplater.py:102
+msgid "-X"
+msgstr "-X"
+
+#: printrun\objectplater.py:105
+msgid "-Y"
+msgstr "-Y"
+
+#: printrun\objectplater.py:108
+msgid "-Z"
+msgstr "-Z"
+
+#: printrun\objectplater.py:114
+msgid "Choose axis to cut along:"
+msgstr "Выберите ось разреза:"
+
+#: printrun\objectplater.py:116
+msgid "Doubleclick to set the cutting plane."
+msgstr "Двойным щелчком задайте плоскость разреза."
+
+#: printrun\objectplater.py:118
+msgid "Process Cut"
+msgstr "Разрезать"
+
+#: printrun\objectplater.py:204
+msgid "Autoplating"
+msgstr "Авторазмещение"
+
+#: printrun\objectplater.py:251
+msgid "Bed full, sorry sir :("
+msgstr "На столе больше нет места."
+
+#: printrun\objectplater.py:263
+msgid "Are you sure you want to clear the grid? All unsaved changes will be lost."
+msgstr "Очистить стол? Все несохранённые изменения будут потеряны."
+
+#: printrun\objectplater.py:264
+msgid "Clear the grid?"
+msgstr "Очистить стол?"
+
+#: printrun\objectplater.py:338
+msgid "Pick file to load"
+msgstr "Выберите файл для загрузки"
+
+#: printrun\objectplater.py:350
+msgid "Pick file to save to"
+msgstr "Выберите файл для сохранения"
+
+#: printrun\objectplater.py:367
+msgid "STL Plate Builder"
+msgstr "Компоновка STL на столе"
+
+#: printrun\printcore.py:284
+msgid "Aborting connection attempt after 4 failed writes."
+msgstr "Подключение прервано после четырёх неудачных попыток записи."
+
+#: printrun\printcore.py:542 printrun\printcore.py:561
+#: printrun\pronsole.py:1039 printrun\pronsole.py:1097
+#: printrun\pronterface.py:207 printrun\pronterface.py:1287
+#: printrun\pronterface.py:1423 printrun\pronterface.py:1496
+msgid "Not connected to printer."
+msgstr "Нет подключения к принтеру."
+
+#: printrun\printcore.py:573
+msgid "Print start callback failed with:"
+msgstr "Ошибка обработчика начала печати:"
+
+#: printrun\printcore.py:587
+msgid "Print end callback failed with:"
+msgstr "Ошибка обработчика завершения печати:"
+
+#: printrun\printcore.py:590
+msgid "Print thread died due to the following error:"
+msgstr "Поток печати остановлен из-за ошибки:"
+
+#: printrun\printcore.py:694
+msgid "Could not analyze command %s:"
+msgstr "Не удалось разобрать команду %s:"
+
+#: printrun\projectlayer.py:144
+msgid "No valid file loaded."
+msgstr "Загрузите подходящий файл."
+
+#: printrun\projectlayer.py:195
+msgid "Showing, Runtime {:.3f} s"
+msgstr "Экспонирование, прошло {:.3f} с"
+
+#: printrun\projectlayer.py:205
+msgid "Lowering, Runtime {:.3f} s"
+msgstr "Опускание, прошло {:.3f} с"
+
+#: printrun\projectlayer.py:207
+msgid "Rising, Runtime {:.3f} s"
+msgstr "Подъём, прошло {:.3f} с"
+
+#: printrun\projectlayer.py:239
+msgid "Hiding, Runtime {:.3f} s"
+msgstr "Затемнение, прошло {:.3f} с"
+
+#: printrun\projectlayer.py:257
+msgid "End"
+msgstr "Конец"
+
+#: printrun\projectlayer.py:312
+msgid "Layer Projector Control"
+msgstr "Управление проекцией слоёв"
+
+#: printrun\projectlayer.py:329
+msgid "Controls"
+msgstr "Управление"
+
+#: printrun\projectlayer.py:332 printrun\spoolmanager\spoolmanager_gui.py:294
+msgid "Load"
+msgstr "Открыть"
+
+#: printrun\projectlayer.py:334
+msgid "Choose a SVG file created from Slic3r or Skeinforge, a PrusaSlicer SL1-file or a zip file of bitmap images (.3dlp.zip)."
+msgstr ""
+"Выберите SVG из Slic3r или Skeinforge, файл SL1 из PrusaSlicer или архив "
+"растровых изображений (.3dlp.zip)."
+
+#: printrun\projectlayer.py:339
+msgid "Start"
+msgstr "Старт"
+
+#: printrun\projectlayer.py:341
+msgid "Starts the presentation of the slices."
+msgstr "Начать показ слоёв."
+
+#: printrun\projectlayer.py:348
+msgid "Pauses the presentation. Can be resumed afterwards by clicking this button, or restarted by clicking start again."
+msgstr ""
+"Приостановить показ. Повторное нажатие продолжит показ, а кнопка «Старт» "
+"запустит его заново."
+
+#: printrun\projectlayer.py:354 printrun\projectlayer.py:1116
+msgid "Stop"
+msgstr "Стоп"
+
+#: printrun\projectlayer.py:356
+msgid "Stops presenting the slices."
+msgstr "Остановить показ слоёв."
+
+#: printrun\projectlayer.py:361
+msgid "Settings"
+msgstr "Настройки"
+
+#: printrun\projectlayer.py:366
+msgid "Layerheight (mm):"
+msgstr "Высота слоя (мм):"
+
+#: printrun\projectlayer.py:372
+msgid "The thickness of each slice. Should match the value used to slice the model. SVG files update this value automatically, 3dlp.zip files have to be manually entered."
+msgstr ""
+"Толщина слоя должна совпадать со значением в слайсере. Для SVG она задаётся "
+"автоматически, для 3dlp.zip введите её вручную."
+
+#: printrun\projectlayer.py:376
+msgid "Exposure (s):"
+msgstr "Засветка (с):"
+
+#: printrun\projectlayer.py:382
+msgid "How long each slice should be displayed."
+msgstr "Время экспонирования каждого слоя."
+
+#: printrun\projectlayer.py:385
+msgid "Blank (s):"
+msgstr "Пауза (с):"
+
+#: printrun\projectlayer.py:391
+msgid "The pause length between slices. This should take into account any movement of the Z axis, plus time to prepare the resin surface (sliding, tilting, sweeping, etc)."
+msgstr ""
+"Пауза между слоями. Учтите время на перемещение оси Z и подготовку "
+"поверхности смолы (сдвиг, наклон, разравнивание и т. п.)."
+
+#: printrun\projectlayer.py:395
+msgid "Scale:"
+msgstr "Масштаб:"
+
+#: printrun\projectlayer.py:401
+msgid "The additional scaling of each slice."
+msgstr "Дополнительное масштабирование каждого слоя."
+
+#: printrun\projectlayer.py:404
+msgid "Direction:"
+msgstr "Направление:"
+
+#: printrun\projectlayer.py:406
+msgid "Bottom Up"
+msgstr "Снизу вверх"
+
+#: printrun\projectlayer.py:406
+msgid "Top Down"
+msgstr "Сверху вниз"
+
+#: printrun\projectlayer.py:417
+msgid "The direction the Z axis should move. Top Down is where the projector is above the model, Bottom up is where the projector is below the model."
+msgstr ""
+"Направление движения по оси Z. «Сверху вниз» — проектор над моделью, «Снизу "
+"вверх» — под моделью."
+
+#: printrun\projectlayer.py:421
+msgid "Overshoot (mm):"
+msgstr "Доп. ход (мм):"
+
+#: printrun\projectlayer.py:427
+msgid "How far the axis should move beyond the next slice position for each slice. For Top Down printers this would dunk the model under the resi and then return. For Bottom Up printers this would raise the base away from the vat and then return."
+msgstr ""
+"Расстояние за позицией следующего слоя. При печати сверху вниз модель "
+"погружается в смолу и возвращается, при печати снизу вверх платформа отходит"
+" от ванны и возвращается."
+
+#: printrun\projectlayer.py:432
+msgid "Pre-lift Gcode:"
+msgstr "G-код до подъёма:"
+
+#: printrun\projectlayer.py:436
+msgid "Additional gcode to run before raising the Z-axis. Be sure to take into account any additional time needed in the pause value, and be careful what gcode is added!"
+msgstr ""
+"Дополнительный G-код перед подъёмом по Z. Учтите время выполнения в "
+"длительности паузы и тщательно проверьте команды!"
+
+#: printrun\projectlayer.py:442
+msgid "Post-lift Gcode:"
+msgstr "G-код после подъёма:"
+
+#: printrun\projectlayer.py:446
+msgid "Additional gcode to run after raising the Z-axis. Be sure to take into account any additional time needed in the pause value, and be careful what gcode is added!"
+msgstr ""
+"Дополнительный G-код после подъёма по Z. Учтите время выполнения в "
+"длительности паузы и тщательно проверьте команды!"
+
+#: printrun\projectlayer.py:453
+msgid "X Resolution (px):"
+msgstr "Разрешение X (пкс):"
+
+#: printrun\projectlayer.py:457
+msgid "The projector resolution in the X axis."
+msgstr "Разрешение проектора по оси X."
+
+#: printrun\projectlayer.py:460
+msgid "Y Resolution (px):"
+msgstr "Разрешение Y (пкс):"
+
+#: printrun\projectlayer.py:464
+msgid "The projector resolution in the Y axis."
+msgstr "Разрешение проектора по оси Y."
+
+#: printrun\projectlayer.py:467
+msgid "Offset in X (mm):"
+msgstr "Сдвиг по X (мм):"
+
+#: printrun\projectlayer.py:473
+msgid "How far the slice should be offset from the edge in the X axis."
+msgstr "Отступ слоя от края по оси X."
+
+#: printrun\projectlayer.py:476
+msgid "Offset in Y (mm):"
+msgstr "Сдвиг по Y (мм):"
+
+#: printrun\projectlayer.py:482
+msgid "How far the slice should be offset from the edge in the Y axis."
+msgstr "Отступ слоя от края по оси Y."
+
+#: printrun\projectlayer.py:485
+msgid "Projected X (mm):"
+msgstr "Ширина проекции (мм):"
+
+#: printrun\projectlayer.py:491
+msgid "The actual width of the entire projected image. Use the Calibrate grid to show the full size of the projected image, and measure the width at the same level where the slice will be projected onto the resin."
+msgstr ""
+"Фактическая ширина всей проекции. Включите калибровочную сетку и измерьте её"
+" ширину на уровне поверхности смолы, где будет проецироваться слой."
+
+#: printrun\projectlayer.py:496
+msgid "Z-Axis Speed (mm/min):"
+msgstr "Скорость Z (мм/мин):"
+
+#: printrun\projectlayer.py:501
+msgid "Speed of the Z axis in mm/minute. Take into account that slower rates may require a longer pause value."
+msgstr ""
+"Скорость движения по оси Z в мм/мин. При низкой скорости может потребоваться"
+" более длинная пауза."
+
+#: printrun\projectlayer.py:508
+msgid "Display"
+msgstr "Отображение"
+
+#: printrun\projectlayer.py:512
+msgid "Fullscreen"
+msgstr "На весь экран"
+
+#: printrun\projectlayer.py:514
+msgid "Toggles the project screen to full size."
+msgstr "Переключить полноэкранный режим проектора."
+
+#: printrun\projectlayer.py:518
+msgid "Calibrate"
+msgstr "Калибровка"
+
+#: printrun\projectlayer.py:520
+msgid "Toggles the calibration grid. Each grid should be 10 mm x 10 mm in size."
+msgstr ""
+"Показать или скрыть калибровочную сетку. Размер каждой ячейки должен быть 10"
+" × 10 мм."
+
+#: printrun\projectlayer.py:521
+msgid " Use the grid to ensure the projected size is correct. See also the help for the ProjectedX field."
+msgstr ""
+" Проверьте размер проекции по сетке. См. также подсказку к полю «Ширина "
+"проекции»."
+
+#: printrun\projectlayer.py:527
+msgid "1st Layer"
+msgstr "Первый слой"
+
+#: printrun\projectlayer.py:529
+msgid "Displays the first layer of the model. Use this to project the first layer for longer so it holds to the base. Note: this value does not affect the first layer when the 'Start' run is started, it should be used manually."
+msgstr ""
+"Показать первый слой вручную. Для лучшего сцепления с платформой можно "
+"увеличить время засветки. При запуске кнопкой «Старт» эта настройка на "
+"первый слой не влияет."
+
+#: printrun\projectlayer.py:539
+msgid "How long to display the first layer for. -1 = unlimited."
+msgstr ""
+"Длительность показа первого слоя. Значение −1 означает показ без ограничения"
+" времени."
+
+#: printrun\projectlayer.py:544
+msgid "Red"
+msgstr "Красный"
+
+#: printrun\projectlayer.py:546
+msgid "Toggles whether the image should be red. Useful for positioning whilst resin is in the printer as it should not cause a reaction."
+msgstr ""
+"Показывать изображение красным. Удобно для позиционирования при заполненной "
+"ванне, если смола нечувствительна к красному свету."
+
+#: printrun\projectlayer.py:553
+msgid "Info"
+msgstr "Информация"
+
+#: printrun\projectlayer.py:558
+msgid "File:"
+msgstr "Файл:"
+
+#: printrun\projectlayer.py:559
+msgid "The name of the model currently loaded."
+msgstr "Имя загруженной модели."
+
+#: printrun\projectlayer.py:564
+msgid "Total Layers:"
+msgstr "Всего слоёв:"
+
+#: printrun\projectlayer.py:565
+msgid "The total number of layers found in the model."
+msgstr "Общее число слоёв в модели."
+
+#: printrun\projectlayer.py:570
+msgid "Current Layer:"
+msgstr "Текущий слой:"
+
+#: printrun\projectlayer.py:571
+msgid "The current layer being displayed."
+msgstr "Номер отображаемого слоя."
+
+#: printrun\projectlayer.py:576
+msgid "Estimated Time:"
+msgstr "Осталось:"
+
+#: printrun\projectlayer.py:577
+msgid "An estimate of the remaining time until print completion."
+msgstr "Оценка времени до завершения печати."
+
+#: printrun\projectlayer.py:582
+msgid "Status:"
+msgstr "Состояние:"
+
+#: printrun\projectlayer.py:583
+msgid "Latest activity, information and error messages."
+msgstr "Последние действия, уведомления и сообщения об ошибках."
+
+#: printrun\projectlayer.py:621
+msgid "Layer Projector Display"
+msgstr "Проекция слоёв"
+
+#: printrun\projectlayer.py:736 printrun\projectlayer.py:766
+msgid "{} is not a zip file."
+msgstr "{} — не ZIP-архив."
+
+#: printrun\projectlayer.py:834
+msgid "Could not load .sl1 config."
+msgstr "Не удалось загрузить настройки .sl1."
+
+#: printrun\projectlayer.py:859 printrun\pronterface.py:1614
+msgid "Open file to print"
+msgstr "Открыть файл для печати"
+
+#: printrun\projectlayer.py:861
+msgid "All supported files"
+msgstr "Все поддерживаемые файлы"
+
+#: printrun\projectlayer.py:863
+msgid "Slic3r or Skeinforge SVG files"
+msgstr "Файлы SVG из Slic3r или Skeinforge"
+
+#: printrun\projectlayer.py:864
+msgid "3DLP Zip files"
+msgstr "Архивы ZIP для 3DLP"
+
+#: printrun\projectlayer.py:865
+msgid "Prusa SL1 files"
+msgstr "Файлы Prusa SL1"
+
+#: printrun\projectlayer.py:870 printrun\pronsole.py:949
+#: printrun\pronsole.py:990 printrun\pronterface.py:1628
+msgid "File not found!"
+msgstr "Файл не найден!"
+
+#: printrun\projectlayer.py:880
+msgid "{} is not a sliced svg- or zip-file."
+msgstr "{} — требуется SVG или ZIP с нарезанной моделью."
+
+#: printrun\projectlayer.py:894
+msgid "{} is not a sliced svg-file or zip-file."
+msgstr "{} — требуется SVG или ZIP с нарезанной моделью."
+
+#: printrun\projectlayer.py:897
+msgid "{} layers found, total height {:.2f} mm"
+msgstr "Слоёв: {}, общая высота: {:.2f} мм"
+
+#: printrun\projectlayer.py:957 printrun\projectlayer.py:1074
+msgid "No model loaded!"
+msgstr "Модель не загружена!"
+
+#: printrun\projectlayer.py:1076
+msgid "Starting..."
+msgstr "Запуск..."
+
+#: printrun\projectlayer.py:1107
+msgid "Stopping..."
+msgstr "Остановка..."
+
+#: printrun\projectlayer.py:1150
+msgid "Continue"
+msgstr "Продолжить"
+
+#: printrun\projectlayer.py:1158
+msgid ""
+"Are you sure you want to reset all the settings to the defaults?\n"
+"Be aware that the defaults are not guaranteed to work well with your machine."
+msgstr ""
+"Восстановить все настройки по умолчанию?\n"
+"Они могут не подойти для вашего принтера."
+
+#: printrun\projectlayer.py:1161
+msgid "Reset Layer Projector Settings"
+msgstr "Сброс настроек проектора слоёв"
+
+#: printrun\projectlayer.py:1194
+msgid "Layer Projector settings reset"
+msgstr "Настройки проектора слоёв сброшены"
+
+#: printrun\pronsole.py:183
+msgid "Build Dimensions:"
+msgstr "Область печати:"
+
+#: printrun\pronsole.py:183
+msgid ""
+"Dimensions of Build Platform\n"
+" & optional offset of origin\n"
+" & optional switch position\n"
+"\n"
+"Examples:\n"
+"   XXXxYYY\n"
+"   XXX,YYY,ZZZ\n"
+"   XXXxYYYxZZZ+OffX+OffY+OffZ\n"
+"XXXxYYYxZZZ+OffX+OffY+OffZ+HomeX+HomeY+HomeZ"
+msgstr ""
+"Размеры области печати\n"
+" и необязательные параметры:\n"
+" смещение начала координат и положение концевиков\n"
+"\n"
+"Примеры:\n"
+"   XXXxYYY\n"
+"   XXX,YYY,ZZZ\n"
+"   XXXxYYYxZZZ+OffX+OffY+OffZ\n"
+"XXXxYYYxZZZ+OffX+OffY+OffZ+HomeX+HomeY+HomeZ"
+
+#: printrun\pronsole.py:213
+msgid "Welcome to the printer console! Type \"help\" for a list of available commands."
+msgstr ""
+"Добро пожаловать в консоль принтера! Для просмотра списка команд введите "
+"help."
+
+#: printrun\pronsole.py:294
+msgid "Error command output:"
+msgstr "Вывод команды обработки ошибки:"
+
+#: printrun\pronsole.py:366
+msgid "Gcodes are passed through to the printer as they are"
+msgstr "G-код передаётся принтеру без изменений"
+
+#: printrun\pronsole.py:376
+msgid "Executes a python command. Example:"
+msgstr "Выполнить команду Python. Пример:"
+
+#: printrun\pronsole.py:390 printrun\pronsole.py:398
+msgid "SENDING:"
+msgstr "ОТПРАВКА:"
+
+#: printrun\pronsole.py:393 printrun\pronsole.py:401 printrun\pronsole.py:1448
+#: printrun\pronsole.py:1475 printrun\pronsole.py:1547
+#: printrun\pronterface.py:458 printrun\pronterface.py:478
+#: printrun\pronterface.py:495 printrun\pronterface.py:510
+msgid "Printer is not online."
+msgstr "Принтер не на связи."
+
+#: printrun\pronsole.py:411
+msgid ""
+"Are you sure you want to exit while printing?\n"
+"Disables all heaters upon exit."
+msgstr ""
+"Выйти во время печати?\n"
+"При выходе все нагреватели отключатся."
+
+#: printrun\pronsole.py:416
+msgid "Setting extruder temp to 0"
+msgstr "Устанавливается температура экструдера 0 °C"
+
+#: printrun\pronsole.py:420
+msgid "Setting bed temp to 0"
+msgstr "Устанавливается температура стола 0 °C"
+
+#: printrun\pronsole.py:422
+msgid "Disconnecting from printer..."
+msgstr "Отключение от принтера..."
+
+#: printrun\pronsole.py:424
+msgid "Exiting program. Goodbye!"
+msgstr "Выход из программы. До встречи!"
+
+#: printrun\pronsole.py:430
+msgid "Disconnects from the printer and exits the program."
+msgstr "Отключиться от принтера и выйти из программы."
+
+#: printrun\pronsole.py:464
+msgid "' defined"
+msgstr "' задан"
+
+#: printrun\pronsole.py:464 printrun\pronsole.py:524 printrun\pronsole.py:528
+#: printrun\pronsole.py:569 printrun\pronsole.py:572 printrun\pronsole.py:574
+msgid "Macro '"
+msgstr "Макрос '"
+
+#: printrun\pronsole.py:476 printrun\pronsole.py:493
+msgid "Empty macro - cancelled"
+msgstr "Пустой макрос. Действие отменено"
+
+#: printrun\pronsole.py:513
+msgid "Enter macro using indented lines, end with empty line"
+msgstr ""
+"Вводите строки макроса с отступом. Для завершения оставьте строку пустой"
+
+#: printrun\pronsole.py:524
+msgid "' removed"
+msgstr "' удалён"
+
+#: printrun\pronsole.py:528 printrun\pronsole.py:574
+msgid "' is not defined"
+msgstr "' не задан"
+
+#: printrun\pronsole.py:537
+msgid "' is being used by built-in command"
+msgstr "' занято встроенной командой"
+
+#: printrun\pronsole.py:537
+msgid "Name '"
+msgstr "Имя '"
+
+#: printrun\pronsole.py:557
+msgid "Define single-line macro: macro <name> <definition>"
+msgstr "Однострочный макрос: macro <имя> <определение>"
+
+#: printrun\pronsole.py:558
+msgid "Define multi-line macro:  macro <name>"
+msgstr "Многострочный макрос: macro <имя>"
+
+#: printrun\pronsole.py:559
+msgid "Enter macro definition in indented lines. Use {0} .. {N} to substitute macro arguments"
+msgstr ""
+"Вводите строки макроса с отступом. Для подстановки аргументов используйте "
+"{0} .. {N}"
+
+#: printrun\pronsole.py:560
+msgid "Enter python code, prefixed with !  Use arg[0] .. arg[N] to substitute macro arguments"
+msgstr ""
+"Перед кодом Python ставьте ! Для подстановки аргументов используйте arg[0] "
+".. arg[N]"
+
+#: printrun\pronsole.py:561
+msgid "Delete macro:             macro <name> /d"
+msgstr "Удалить макрос: macro <имя> /d"
+
+#: printrun\pronsole.py:562
+msgid "Show macro definition:    macro <name> /s"
+msgstr "Показать определение макроса: macro <имя> /s"
+
+#: printrun\pronsole.py:563
+msgid "'macro' without arguments displays list of defined macros"
+msgstr "Команда macro без аргументов выводит список заданных макросов"
+
+#: printrun\pronsole.py:569
+msgid "' defined as:"
+msgstr "' задан так:"
+
+#: printrun\pronsole.py:572
+msgid "' defined as: '"
+msgstr "' задан как: '"
+
+#: printrun\pronsole.py:587 printrun\pronsole.py:606
+msgid "Unknown variable '%s'"
+msgstr "Неизвестная переменная «%s»"
+
+#: printrun\pronsole.py:590
+msgid "Bad value %s for variable '%s': %s"
+msgstr "Недопустимое значение %s для переменной «%s»: %s"
+
+#: printrun\pronsole.py:592
+msgid "Bad value for variable '%s', expecting %s (%s)"
+msgstr "Неверное значение переменной «%s», ожидается %s (%s)"
+
+#: printrun\pronsole.py:611
+msgid "Set variable:   set <variable> <value>"
+msgstr "Задать переменную: set <переменная> <значение>"
+
+#: printrun\pronsole.py:612
+msgid "Show variable:  set <variable>"
+msgstr "Показать переменную: set <переменная>"
+
+#: printrun\pronsole.py:613
+msgid "'set' without arguments displays all variables"
+msgstr "Команда set без аргументов выводит все переменные"
+
+#: printrun\pronsole.py:639
+msgid "Unable to load configuration file: %s"
+msgstr "Не удалось загрузить файл настроек: %s"
+
+#: printrun\pronsole.py:724
+msgid "Saving failed for "
+msgstr "Не удалось сохранить "
+
+#: printrun\pronsole.py:753
+msgid "increase verbosity"
+msgstr "подробный вывод"
+
+#: printrun\pronsole.py:754
+msgid "load this file on startup instead of .pronsolerc ; you may chain config files, if so settings auto-save will use the last specified file"
+msgstr ""
+"загрузить этот файл вместо .pronsolerc при запуске. Можно указать несколько "
+"файлов, настройки сохранятся в последнем из них"
+
+#: printrun\pronsole.py:755
+msgid "executes command after configuration/.pronsolerc is loaded ; macros/settings from these commands are not autosaved"
+msgstr ""
+"выполнить команду после загрузки настроек из файла конфигурации или "
+".pronsolerc. Макросы и настройки этих команд автоматически не сохраняются"
+
+#: printrun\pronsole.py:756
+msgid "file to load"
+msgstr "файл для загрузки"
+
+#: printrun\pronsole.py:795 printrun\pronsole.py:805
+msgid "Error: You are trying to connect to a non-existing port."
+msgstr "Ошибка: указанный порт не существует."
+
+#: printrun\pronsole.py:797
+msgid "Error: You don't have permission to open %s."
+msgstr "Ошибка: нет прав на открытие %s."
+
+#: printrun\pronsole.py:798
+msgid "You might need to add yourself to the dialout group."
+msgstr "Возможно, нужно добавить свою учётную запись в группу dialout."
+
+#: printrun\pronsole.py:828
+msgid "' ignored"
+msgstr "' пропущено"
+
+#: printrun\pronsole.py:828
+msgid "Bad baud value '"
+msgstr "Неверное значение скорости связи '"
+
+#: printrun\pronsole.py:830
+msgid "No serial ports detected - please specify a port"
+msgstr "Последовательные порты не обнаружены. Укажите порт"
+
+#: printrun\pronsole.py:833
+msgid "No port specified - connecting to %s at %dbps"
+msgstr "Порт не указан. Подключение к %s на скорости %d бит/с"
+
+#: printrun\pronsole.py:843
+msgid "Connect to printer"
+msgstr "Подключиться к принтеру"
+
+#: printrun\pronsole.py:844
+msgid "connect <port> <baudrate>"
+msgstr "connect <порт> <скорость>"
+
+#: printrun\pronsole.py:845
+msgid "If port and baudrate are not specified, connects to first detected port at 115200bps"
+msgstr ""
+"Если порт и скорость не указаны, подключение выполняется к первому "
+"найденному порту на скорости 115200 бит/с"
+
+#: printrun\pronsole.py:848
+msgid "Available ports: "
+msgstr "Доступные порты: "
+
+#: printrun\pronsole.py:850
+msgid "No serial ports were automatically found."
+msgstr "Автоматически найти последовательные порты не удалось."
+
+#: printrun\pronsole.py:883
+msgid "Printer is now online"
+msgstr "Принтер на связи"
+
+#: printrun\pronsole.py:890
+msgid "Disconnects from the printer"
+msgstr "Отключиться от принтера"
+
+#: printrun\pronsole.py:897
+msgid "Blocks until printer is online"
+msgstr "Ждать подключения принтера"
+
+#: printrun\pronsole.py:898
+msgid "Warning: if something goes wrong, this can block pronsole forever"
+msgstr "Внимание! При ошибке Pronsole может зависнуть на неопределённое время"
+
+#: printrun\pronsole.py:907
+msgid "Disconnecting after 4 failed writes."
+msgstr "Отключение после четырёх неудачных попыток записи."
+
+#: printrun\pronsole.py:945 printrun\pronsole.py:982
+msgid "No file name given."
+msgstr "Имя файла не указано."
+
+#: printrun\pronsole.py:947 printrun\pronterface.py:1660
+msgid "Loading file: %s"
+msgstr "Загрузка файла: %s"
+
+#: printrun\pronsole.py:952
+msgid "Loaded %s, %d lines."
+msgstr "Загружен файл %s, строк: %d."
+
+#: printrun\pronsole.py:953 printrun\pronterface.py:1767
+msgid "Estimated duration: %d layers, %s"
+msgstr "Оценка печати: слоёв — %d, время — %s"
+
+#: printrun\pronsole.py:977
+msgid "Loads a gcode file (with tab-completion)"
+msgstr "Загрузить файл G-кода (автодополнение по Tab)"
+
+#: printrun\pronsole.py:988
+msgid "Slicing file: %s"
+msgstr "Нарезка файла: %s"
+
+#: printrun\pronsole.py:995
+msgid "Entering slicer settings: %s"
+msgstr "Открытие настроек слайсера: %s"
+
+#: printrun\pronsole.py:1005
+msgid "Loading sliced file."
+msgstr "Загрузка файла после нарезки."
+
+#: printrun\pronsole.py:1008
+msgid "Slicing failed: %s"
+msgstr "Ошибка нарезки: %s"
+
+#: printrun\pronsole.py:1021
+msgid "Creates a gcode file from an stl model using the slicer (with tab-completion)"
+msgstr ""
+"Создать G-код из модели STL с помощью слайсера (автодополнение по Tab)"
+
+#: printrun\pronsole.py:1022
+msgid "slice filename.stl - create gcode file"
+msgstr "slice filename.stl — создать файл G-кода"
+
+#: printrun\pronsole.py:1023
+msgid "slice filename.stl view - create gcode file and view using skeiniso (if using skeinforge)"
+msgstr ""
+"slice filename.stl view — создать G-код и открыть в skeiniso (для "
+"Skeinforge)"
+
+#: printrun\pronsole.py:1024
+msgid "slice set - adjust slicer settings"
+msgstr "slice set — изменить настройки слайсера"
+
+#: printrun\pronsole.py:1036
+msgid "Please enter target name in 8.3 format."
+msgstr "Введите имя файла назначения в формате 8.3."
+
+#: printrun\pronsole.py:1042
+msgid "Uploading as %s"
+msgstr "Запись под именем %s"
+
+#: printrun\pronsole.py:1043
+msgid "Uploading %s"
+msgstr "Передача %s"
+
+#: printrun\pronsole.py:1045
+msgid "Press Ctrl-C to interrupt upload."
+msgstr "Чтобы прервать передачу, нажмите Ctrl+C."
+
+#: printrun\pronsole.py:1048
+msgid "Progress: "
+msgstr "Выполнено: "
+
+#: printrun\pronsole.py:1059
+msgid "Upload completed. %s should now be on the card."
+msgstr "Передача завершена. Файл %s должен быть на карте."
+
+#: printrun\pronsole.py:1063
+msgid "...interrupted!"
+msgstr "...прервано!"
+
+#: printrun\pronsole.py:1065
+msgid "Something wrong happened while uploading:"
+msgstr "Ошибка при передаче:"
+
+#: printrun\pronsole.py:1071
+msgid "A partial file named %s may have been written to the sd card."
+msgstr "Файл %s мог записаться на SD-карту лишь частично."
+
+#: printrun\pronsole.py:1084
+msgid "Uploads a gcode file to the sd card"
+msgstr "Записать файл G-кода на SD-карту"
+
+#: printrun\pronsole.py:1088
+msgid "Send a loaded gcode file to the printer. Load a file with the load command first."
+msgstr ""
+"Отправить загруженный G-код принтеру. Сначала загрузите файл командой load."
+
+#: printrun\pronsole.py:1090
+msgid "Send a loaded gcode file to the printer. You have %s loaded right now."
+msgstr "Отправить загруженный G-код принтеру. Сейчас загружен файл %s."
+
+#: printrun\pronsole.py:1094 printrun\pronterface.py:887
+#: printrun\pronterface.py:1420
+msgid "No file loaded. Please use load first."
+msgstr "Файл не загружен. Сначала выполните команду load."
+
+#: printrun\pronsole.py:1099
+msgid "Printing %s"
+msgstr "Печать %s"
+
+#: printrun\pronsole.py:1100
+msgid "You can monitor the print with the monitor command."
+msgstr "Для наблюдения за печатью используйте команду monitor."
+
+#: printrun\pronsole.py:1109
+msgid "Not printing, cannot pause."
+msgstr "Печать не идёт. Пауза недоступна."
+
+#: printrun\pronsole.py:1115
+msgid "Pauses a running print"
+msgstr "Приостановить текущую печать"
+
+#: printrun\pronsole.py:1122
+msgid "Not paused, unable to resume. Start a print first."
+msgstr "Печать не приостановлена. Для возобновления сначала начните печать."
+
+#: printrun\pronsole.py:1132
+msgid "Resumes a paused print."
+msgstr "Возобновить приостановленную печать."
+
+#: printrun\pronsole.py:1141
+msgid "Files on SD card:"
+msgstr "Файлы на SD-карте:"
+
+#: printrun\pronsole.py:1156 printrun\pronsole.py:1198
+#: printrun\pronsole.py:1491
+msgid "Printer is not online. Please connect to it first."
+msgstr "Принтер не на связи. Сначала подключитесь к нему."
+
+#: printrun\pronsole.py:1161
+msgid "Lists files on the SD card"
+msgstr "Показать файлы на SD-карте"
+
+#: printrun\pronsole.py:1165 printrun\pronterface.py:2086
+msgid "Opening file failed."
+msgstr "Не удалось открыть файл."
+
+#: printrun\pronsole.py:1171 printrun\pronterface.py:2092
+msgid "Starting print"
+msgstr "Начало печати"
+
+#: printrun\pronsole.py:1194
+msgid "Resets the printer."
+msgstr "Перезагрузить контроллер принтера."
+
+#: printrun\pronsole.py:1204
+msgid "File is not present on card. Please upload it first."
+msgstr "Файл отсутствует на карте. Сначала запишите его на карту."
+
+#: printrun\pronsole.py:1208
+msgid "Printing file: %s from SD card."
+msgstr "Печать файла %s с SD-карты."
+
+#: printrun\pronsole.py:1209
+msgid "Requesting SD print..."
+msgstr "Запрос на печать с SD-карты..."
+
+#: printrun\pronsole.py:1213
+msgid "Print a file from the SD card. Tab completes with available file names."
+msgstr "Печатать файл с SD-карты. Нажмите Tab для автодополнения имени файла."
+
+#: printrun\pronsole.py:1214
+msgid "sdprint filename.g"
+msgstr "sdprint filename.g"
+
+#: printrun\pronsole.py:1231
+msgid "Print resumed at: %s"
+msgstr "Печать возобновлена в %s"
+
+#: printrun\pronsole.py:1233
+msgid "Print started at: %s"
+msgstr "Печать начата в %s"
+
+#: printrun\pronsole.py:1244
+msgid "Start command output:"
+msgstr "Вывод команды начала печати:"
+
+#: printrun\pronsole.py:1249 printrun\pronsole.py:1256
+msgid "Failed to set power settings:"
+msgstr "Не удалось изменить параметры питания:"
+
+#: printrun\pronsole.py:1260
+msgid "Print ended at: %(end_time)s and took %(duration)s"
+msgstr "Печать завершена в %(end_time)s. Длительность: %(duration)s"
+
+#: printrun\pronsole.py:1286
+msgid "Final command output:"
+msgstr "Вывод команды завершения печати:"
+
+#: printrun\pronsole.py:1320 printrun\pronterface.py:2045
+msgid "Received command %s"
+msgstr "Получена команда %s"
+
+#: printrun\pronsole.py:1386
+msgid "Printer is not currently printing. No ETA available."
+msgstr "Печать не идёт. Оценка времени недоступна."
+
+#: printrun\pronsole.py:1389
+msgid "Est: %s of %s remaining"
+msgstr "Осталось примерно %s из %s"
+
+#: printrun\pronsole.py:1394
+msgid "Displays estimated remaining print time."
+msgstr "Показать примерное время до окончания печати."
+
+#: printrun\pronsole.py:1404
+msgid "Hotend temperature presets updated, PLA:%s, ABS:%s"
+msgstr "Обновлены температуры сопла. PLA: %s, ABS: %s"
+
+#: printrun\pronsole.py:1408
+msgid "Bed temperature presets updated, PLA:%s, ABS:%s"
+msgstr "Обновлены температуры стола. PLA: %s, ABS: %s"
+
+#: printrun\pronsole.py:1421 printrun\pronsole.py:1423
+msgid "Hotend: %s%s/%s%s"
+msgstr "Сопло: %s%s/%s%s"
+
+#: printrun\pronsole.py:1424
+msgid "Bed:    %s%s/%s%s"
+msgstr "Стол:  %s%s/%s%s"
+
+#: printrun\pronsole.py:1427
+msgid "Read the extruder and bed temperature."
+msgstr "Узнать температуру экструдера и стола."
+
+#: printrun\pronsole.py:1436 printrun\pronsole.py:1469
+msgid "You must enter a temperature."
+msgstr "Введите температуру."
+
+#: printrun\pronsole.py:1441
+msgid "%s is a high temperature to set your extruder to. Are you sure you want to do that?"
+msgstr "%s — высокая температура для экструдера. Установить её?"
+
+#: printrun\pronsole.py:1446
+msgid "Setting hotend temperature to %s degrees Celsius."
+msgstr "Устанавливается температура сопла %s °C."
+
+#: printrun\pronsole.py:1450 printrun\pronterface.py:460
+msgid "You cannot set negative temperatures. To turn the hotend off entirely, set its temperature to 0."
+msgstr ""
+"Отрицательная температура недопустима. Для отключения нагрева сопла задайте "
+"0."
+
+#: printrun\pronsole.py:1453
+msgid "Sets the hotend temperature to the value entered."
+msgstr "Установить указанную температуру сопла."
+
+#: printrun\pronsole.py:1454 printrun\pronsole.py:1481
+msgid "Enter either a temperature in celsius or one of the following keywords"
+msgstr ""
+"Введите температуру в градусах Цельсия или одно из следующих ключевых слов"
+
+#: printrun\pronsole.py:1473
+msgid "Setting bed temperature to %s degrees Celsius."
+msgstr "Устанавливается температура стола %s °C."
+
+#: printrun\pronsole.py:1477 printrun\pronterface.py:480
+msgid "You cannot set negative temperatures. To turn the bed off entirely, set its temperature to 0."
+msgstr ""
+"Отрицательная температура недопустима. Для отключения нагрева стола задайте "
+"0."
+
+#: printrun\pronsole.py:1480
+msgid "Sets the bed temperature to the value entered."
+msgstr "Установить указанную температуру стола."
+
+#: printrun\pronsole.py:1494
+msgid "Printer is not printing. Please print something before monitoring."
+msgstr "Принтер не печатает. Сначала запустите печать."
+
+#: printrun\pronsole.py:1496
+msgid "Monitoring printer, use ^C to interrupt."
+msgstr "Наблюдение за принтером. Для остановки нажмите Ctrl+C."
+
+#: printrun\pronsole.py:1501 printrun\pronterface.py:424
+msgid "Invalid period given."
+msgstr "Недопустимый интервал."
+
+#: printrun\pronsole.py:1502
+msgid "Updating values every %f seconds."
+msgstr "Интервал обновления данных: %f с."
+
+#: printrun\pronsole.py:1512
+msgid "Print progress: "
+msgstr "Ход печати: "
+
+#: printrun\pronsole.py:1515
+msgid "SD print progress: "
+msgstr "Печать с SD-карты: "
+
+#: printrun\pronsole.py:1523 printrun\pronterface.py:428
+msgid "Done monitoring."
+msgstr "Наблюдение завершено."
+
+#: printrun\pronsole.py:1527
+msgid "Monitor a machine's temperatures and an SD print's status."
+msgstr "Следить за температурой и ходом печати с SD-карты."
+
+#: printrun\pronsole.py:1528
+msgid "monitor - Reports temperature and SD print status (if SD printing) every 5 seconds"
+msgstr ""
+"monitor — показывать температуру и ход печати с SD-карты (если идёт) каждые "
+"5 секунд"
+
+#: printrun\pronsole.py:1529
+msgid "monitor 2 - Reports temperature and SD print status (if SD printing) every 2 seconds"
+msgstr ""
+"monitor 2 — показывать температуру и ход печати с SD-карты (если идёт) "
+"каждые 2 секунды"
+
+#: printrun\pronsole.py:1540
+msgid "You must specify the tool index as an integer."
+msgstr "Укажите номер инструмента целым числом."
+
+#: printrun\pronsole.py:1544
+msgid "Using tool %d."
+msgstr "Выбран инструмент %d."
+
+#: printrun\pronsole.py:1549
+msgid "You cannot set negative tool numbers."
+msgstr "Номер инструмента не может быть отрицательным."
+
+#: printrun\pronsole.py:1552
+msgid "Switches to the specified tool (e.g. doing tool 1 will emit a T1 G-Code)."
+msgstr ""
+"Переключиться на указанный инструмент (например, tool 1 отправит команду "
+"G-кода T1)."
+
+#: printrun\pronsole.py:1556
+msgid "No move specified."
+msgstr "Перемещение не задано."
+
+#: printrun\pronsole.py:1559 printrun\pronsole.py:1621
+#: printrun\pronsole.py:1670 printrun\pronsole.py:1697
+msgid "Printer is currently printing. Please pause the print before you issue manual commands."
+msgstr "Идёт печать. Перед ручным управлением приостановите её."
+
+#: printrun\pronsole.py:1562 printrun\pronsole.py:1694
+msgid "Printer is not online. Unable to move."
+msgstr "Принтер не на связи. Перемещение невозможно."
+
+#: printrun\pronsole.py:1578
+msgid "Unknown axis."
+msgstr "Неизвестная ось."
+
+#: printrun\pronsole.py:1583
+msgid "Invalid distance"
+msgstr "Неверное расстояние"
+
+#: printrun\pronsole.py:1594
+msgid "Move an axis. Specify the name of the axis and the amount. "
+msgstr "Переместить ось. Укажите имя оси и расстояние. "
+
+#: printrun\pronsole.py:1595
+msgid "move X 10 - will move the X axis forward by 10 mm at %s mm/min (default XY speed)"
+msgstr ""
+"move X 10 — переместить по X на +10 мм со скоростью %s мм/мин (по умолчанию "
+"для XY)"
+
+#: printrun\pronsole.py:1596
+msgid "move Y 10 5000 - will move the Y axis forward by 10 mm at 5000 mm/min"
+msgstr "move Y 10 5000 — переместить по Y на +10 мм со скоростью 5000 мм/мин"
+
+#: printrun\pronsole.py:1597
+msgid "move Z -1 - will move the Z axis down by 1mm at %s mm/min (default Z speed)"
+msgstr ""
+"move Z -1 — опустить по Z на 1 мм со скоростью %s мм/мин (по умолчанию для "
+"Z)"
+
+#: printrun\pronsole.py:1598
+msgid "Common amounts are in the tabcomplete list."
+msgstr "Нажмите Tab для выбора типовых значений."
+
+#: printrun\pronsole.py:1618
+msgid "Printer is not online. Unable to extrude."
+msgstr "Принтер не на связи. Подача пластика невозможна."
+
+#: printrun\pronsole.py:1628 printrun\pronsole.py:1677
+msgid "Invalid length given."
+msgstr "Неверная длина."
+
+#: printrun\pronsole.py:1633 printrun\pronsole.py:1682
+msgid "Invalid speed given."
+msgstr "Неверная скорость."
+
+#: printrun\pronsole.py:1641
+msgid "Extruding %f mm of filament."
+msgstr "Подача пластика на %f мм."
+
+#: printrun\pronsole.py:1643
+msgid "Reversing %f mm of filament."
+msgstr "Откат пластика на %f мм."
+
+#: printrun\pronsole.py:1645
+msgid "Length is 0, not doing anything."
+msgstr "Длина равна 0. Действие пропущено."
+
+#: printrun\pronsole.py:1657
+msgid "Extrudes a length of filament, 5 mm by default, or the number of mm given as a parameter"
+msgstr "Подать пластик на указанную длину в мм (по умолчанию 5 мм)"
+
+#: printrun\pronsole.py:1658
+msgid "extrude - extrudes 5 mm of filament at 300 mm/min (5 mm/s)"
+msgstr "extrude — подать 5 мм пластика со скоростью 300 мм/мин (5 мм/с)"
+
+#: printrun\pronsole.py:1659
+msgid "extrude 20 - extrudes 20 mm of filament at 300 mm/min (5 mm/s)"
+msgstr "extrude 20 — подать 20 мм пластика со скоростью 300 мм/мин (5 мм/с)"
+
+#: printrun\pronsole.py:1660
+msgid "extrude -5 - REVERSES 5 mm of filament at 300 mm/min (5 mm/s)"
+msgstr "extrude -5 — ОТКАТИТЬ 5 мм пластика со скоростью 300 мм/мин (5 мм/с)"
+
+#: printrun\pronsole.py:1661
+msgid "extrude 10 210 - extrudes 10 mm of filament at 210 mm/min (3.5 mm/s)"
+msgstr ""
+"extrude 10 210 — подать 10 мм пластика со скоростью 210 мм/мин (3,5 мм/с)"
+
+#: printrun\pronsole.py:1667
+msgid "Printer is not online. Unable to reverse."
+msgstr "Принтер не на связи. Откат пластика невозможен."
+
+#: printrun\pronsole.py:1686
+msgid "Reverses the extruder, 5 mm by default, or the number of mm given as a parameter"
+msgstr "Отвести пластик на указанную длину в мм (по умолчанию 5 мм)"
+
+#: printrun\pronsole.py:1687
+msgid "reverse - reverses 5 mm of filament at 300mm/min (5 mm/s)"
+msgstr "reverse — отвести 5 мм пластика со скоростью 300 мм/мин (5 мм/с)"
+
+#: printrun\pronsole.py:1688
+msgid "reverse 20 - reverses 20 mm of filament at 300mm/min (5 mm/s)"
+msgstr "reverse 20 — отвести 20 мм пластика со скоростью 300 мм/мин (5 мм/с)"
+
+#: printrun\pronsole.py:1689
+msgid "reverse 10 210 - extrudes 10 mm of filament at 210 mm/min (3.5 mm/s)"
+msgstr ""
+"reverse 10 210 — отвести 10 мм пластика со скоростью 210 мм/мин (3,5 мм/с)"
+
+#: printrun\pronsole.py:1690
+msgid "reverse -5 - EXTRUDES 5 mm of filament at 300 mm/min (5 mm/s)"
+msgstr "reverse -5 — ПОДАТЬ 5 мм пластика со скоростью 300 мм/мин (5 мм/с)"
+
+#: printrun\pronsole.py:1712
+msgid "Homes the printer"
+msgstr "Вернуть оси в исходное положение"
+
+#: printrun\pronsole.py:1713
+msgid "home - homes all axes and zeroes the extruder(Using G28 and G92)"
+msgstr ""
+"home — вернуть все оси в исходное положение и обнулить экструдер (G28 и G92)"
+
+#: printrun\pronsole.py:1714
+msgid "home xy - homes x and y axes (Using G28)"
+msgstr "home xy — вернуть оси X и Y в исходное положение (G28)"
+
+#: printrun\pronsole.py:1715
+msgid "home z - homes z axis only (Using G28)"
+msgstr "home z — вернуть только ось Z в исходное положение (G28)"
+
+#: printrun\pronsole.py:1716
+msgid "home e - set extruder position to zero (Using G92)"
+msgstr "home e — обнулить позицию экструдера (G92)"
+
+#: printrun\pronsole.py:1717
+msgid "home xyze - homes all axes and zeroes the extruder (Using G28 and G92)"
+msgstr ""
+"home xyze — вернуть все оси в исходное положение и обнулить экструдер (G28 и"
+" G92)"
+
+#: printrun\pronsole.py:1725
+msgid "; Motors off"
+msgstr "; Двигатели отключены"
+
+#: printrun\pronsole.py:1727
+msgid "; Extruder off"
+msgstr "; Нагрев экструдера отключён"
+
+#: printrun\pronsole.py:1729
+msgid "; Heatbed off"
+msgstr "; Нагрев стола отключён"
+
+#: printrun\pronsole.py:1731
+msgid "; Fan off"
+msgstr "; Вентилятор отключён"
+
+#: printrun\pronsole.py:1733
+msgid "; Power supply off"
+msgstr "; Блок питания отключён"
+
+#: printrun\pronsole.py:1736
+msgid "Printer is not online. Unable to turn it off."
+msgstr "Принтер не на связи. Выключение невозможно."
+
+#: printrun\pronsole.py:1739
+msgid "Turns off everything on the printer"
+msgstr "Выключить все узлы принтера"
+
+#: printrun\pronsole.py:1750
+msgid "G-Code calling host command \"%s\""
+msgstr "Вызов команды хоста «%s» из G-кода"
+
+#: printrun\pronsole.py:1759
+msgid "Runs a custom script. Current gcode filename can be given using $s token."
+msgstr ""
+"Выполнить свой скрипт. Для подстановки имени текущего файла G-кода "
+"используйте $s."
+
+#: printrun\pronsole.py:1769
+msgid "Runs a custom script which output gcode which will in turn be executed. Current gcode filename can be given using $s token."
+msgstr ""
+"Выполнить свой скрипт, а затем выданный им G-код. Для подстановки имени "
+"текущего файла G-кода используйте $s."
+
+#: printrun\pronterface.py:110
+msgid "An exception occurred during an attempt to log a message: {}"
+msgstr "Ошибка при записи сообщения в журнал: {}"
+
+#: printrun\pronterface.py:165
+msgid "Motors off"
+msgstr "Откл. моторы"
+
+#: printrun\pronterface.py:165
+msgid "Switch all motors off"
+msgstr "Отключить все двигатели"
+
+#: printrun\pronterface.py:166
+msgid "Advance extruder by set length"
+msgstr "Подать пластик на заданную длину"
+
+#: printrun\pronterface.py:166
+msgid "Extrude"
+msgstr "Подача"
+
+#: printrun\pronterface.py:167
+msgid "Reverse"
+msgstr "Откат"
+
+#: printrun\pronterface.py:167
+msgid "Reverse extruder by set length"
+msgstr "Отвести пластик на заданную длину"
+
+#: printrun\pronterface.py:188
+msgid "Pronterface"
+msgstr "Pronterface"
+
+#: printrun\pronterface.py:274 printrun\pronterface.py:613
+msgid "Tabbed"
+msgstr "Вкладки"
+
+#: printrun\pronterface.py:277 printrun\pronterface.py:1072
+msgid "Compact"
+msgstr "Компактный"
+
+#: printrun\pronterface.py:384
+msgid "Exit"
+msgstr "Выход"
+
+#: printrun\pronterface.py:384
+msgid "Print in progress ! Are you really sure you want to quit ?"
+msgstr "Идёт печать! Выйти из программы?"
+
+#: printrun\pronterface.py:426
+msgid "Monitoring printer."
+msgstr "Наблюдение за принтером."
+
+#: printrun\pronterface.py:432
+msgid "Please pause or stop print before extruding."
+msgstr "Перед подачей пластика приостановите или остановите печать."
+
+#: printrun\pronterface.py:439
+msgid "Please pause or stop print before reversing."
+msgstr "Перед откатом пластика приостановите или остановите печать."
+
+#: printrun\pronterface.py:455
+msgid "Setting hotend temperature to %g degrees Celsius."
+msgstr "Устанавливается температура сопла %g °C."
+
+#: printrun\pronterface.py:462 printrun\pronterface.py:482
+msgid "You must enter a temperature. (%s)"
+msgstr "Введите температуру. (%s)"
+
+#: printrun\pronterface.py:475
+msgid "Setting bed temperature to %g degrees Celsius."
+msgstr "Устанавливается температура стола %g °C."
+
+#: printrun\pronterface.py:493
+msgid "Setting print speed factor to %d%%."
+msgstr "Коэффициент скорости печати: %d%%."
+
+#: printrun\pronterface.py:497
+msgid "You must enter a speed. (%s)"
+msgstr "Введите скорость. (%s)"
+
+#: printrun\pronterface.py:508
+msgid "Setting print flow factor to %d%%."
+msgstr "Коэффициент подачи пластика: %d%%."
+
+#: printrun\pronterface.py:512
+msgid "You must enter a flow. (%s)"
+msgstr "Введите величину потока. (%s)"
+
+#: printrun\pronterface.py:593
+msgid "Plate function activated"
+msgstr "Открыта компоновка моделей"
+
+#: printrun\pronterface.py:603
+msgid "G-Code plate function activated"
+msgstr "Открыта компоновка G-кода"
+
+#: printrun\pronterface.py:611
+msgid "Plated %s"
+msgstr "Размещено на столе: %s"
+
+#: printrun\pronterface.py:628
+msgid "SD Upload"
+msgstr "Записать на SD"
+
+#: printrun\pronterface.py:632
+msgid "SD Print"
+msgstr "Печать с SD"
+
+#: printrun\pronterface.py:696
+msgid "Manual move outside of the build volume prevented (see the \"Clamp manual moves\" option)."
+msgstr ""
+"Перемещение вручную за пределы области печати заблокировано (см. "
+"«Ограничивать ручное перемещение»)."
+
+#: printrun\pronterface.py:765
+msgid "Attempted to write invalid text to console, which could be due to an invalid baudrate"
+msgstr "В консоль поступил некорректный текст. Проверьте скорость связи"
+
+#: printrun\pronterface.py:767
+msgid "Unhanded exception: "
+msgstr "Необработанное исключение: "
+
+#: printrun\pronterface.py:798
+msgid " Open file"
+msgstr " Открыть файл"
+
+#: printrun\pronterface.py:798
+msgid "&Open..."
+msgstr "&Открыть..."
+
+#: printrun\pronterface.py:799
+msgid " Save file"
+msgstr " Сохранить файл"
+
+#: printrun\pronterface.py:799
+msgid "&Save..."
+msgstr "&Сохранить..."
+
+#: printrun\pronterface.py:808
+msgid "&Recent Files"
+msgstr "&Недавние файлы"
+
+#: printrun\pronterface.py:809
+msgid " Clear output console"
+msgstr " Очистить вывод консоли"
+
+#: printrun\pronterface.py:809
+msgid "Clear console"
+msgstr "Очистить консоль"
+
+#: printrun\pronterface.py:810
+msgid " Closes the Window"
+msgstr " Закрыть окно"
+
+#: printrun\pronterface.py:810
+msgid "E&xit"
+msgstr "В&ыход"
+
+#: printrun\pronterface.py:811
+msgid "&File"
+msgstr "&Файл"
+
+#: printrun\pronterface.py:815
+msgid " Edit open file"
+msgstr " Изменить открытый файл"
+
+#: printrun\pronterface.py:815
+msgid "&Edit..."
+msgstr "&Правка..."
+
+#: printrun\pronterface.py:816
+msgid " Compose 3D models into a single plate"
+msgstr " Разместить несколько 3D-моделей на одном столе"
+
+#: printrun\pronterface.py:817
+msgid " Compose G-Codes into a single plate"
+msgstr " Объединить несколько файлов G-кода на одном столе"
+
+#: printrun\pronterface.py:818
+msgid " Exclude parts of the bed from being printed"
+msgstr " Не печатать на выбранных участках стола"
+
+#: printrun\pronterface.py:818
+msgid "Excluder"
+msgstr "Исключить области"
+
+#: printrun\pronterface.py:819
+msgid " Project slices"
+msgstr " Проецировать слои"
+
+#: printrun\pronterface.py:819
+msgid "Projector"
+msgstr "Проектор"
+
+#: printrun\pronterface.py:822 printrun\spoolmanager\spoolmanager_gui.py:34
+msgid "Spool Manager"
+msgstr "Катушки"
+
+#: printrun\pronterface.py:823
+msgid " Manage different spools of filament"
+msgstr " Управлять катушками пластика"
+
+#: printrun\pronterface.py:824
+msgid "&Tools"
+msgstr "&Инструменты"
+
+#: printrun\pronterface.py:828
+msgid " Recover previous print after a disconnect (homes X, Y, restores Z and E status)"
+msgstr ""
+" Восстановить печать после обрыва связи (возврат X и Y в исходное положение,"
+" восстановление Z и E)"
+
+#: printrun\pronterface.py:828
+msgid "Recover"
+msgstr "Восстановить печать"
+
+#: printrun\pronterface.py:831
+msgid "&Advanced"
+msgstr "&Дополнительно"
+
+#: printrun\pronterface.py:838
+msgid "Print &settings"
+msgstr "Параметры пе&чати"
+
+#: printrun\pronterface.py:839
+msgid "&Filament"
+msgstr "&Пластик"
+
+#: printrun\pronterface.py:840
+msgid "&Printer"
+msgstr "П&ринтер"
+
+#: printrun\pronterface.py:846
+msgid "&Slic3r"
+msgstr "&Slic3r"
+
+#: printrun\pronterface.py:848
+msgid "Failed to load Slic3r configuration:"
+msgstr "Не удалось загрузить настройки Slic3r:"
+
+#: printrun\pronterface.py:854
+msgid "&Macros"
+msgstr "&Макросы"
+
+#: printrun\pronterface.py:855
+msgid "<&New...>"
+msgstr "<&Создать...>"
+
+#: printrun\pronterface.py:856
+msgid " Options dialog"
+msgstr " Открыть настройки программы"
+
+#: printrun\pronterface.py:856
+msgid "&Options"
+msgstr "&Параметры"
+
+#: printrun\pronterface.py:858
+msgid " Adjust slicing settings"
+msgstr " Изменить параметры нарезки"
+
+#: printrun\pronterface.py:858
+msgid "Slicing settings"
+msgstr "Настройки слайсера"
+
+#: printrun\pronterface.py:860
+msgid "Debug communications"
+msgstr "Отладка связи"
+
+#: printrun\pronterface.py:861
+msgid "Print all G-code sent to and received from the printer."
+msgstr "Показывать все отправленные и полученные команды G-кода."
+
+#: printrun\pronterface.py:865
+msgid "Don't autoscroll"
+msgstr "Отключить автопрокрутку"
+
+#: printrun\pronterface.py:866
+msgid "Disables automatic scrolling of the console when new text is added"
+msgstr ""
+"Отключить автоматическую прокрутку консоли при появлении нового текста"
+
+#: printrun\pronterface.py:870
+msgid "&Settings"
+msgstr "&Настройки"
+
+#: printrun\pronterface.py:876
+msgid "&About Printrun"
+msgstr "&О программе Printrun"
+
+#: printrun\pronterface.py:876
+msgid "Show about dialog"
+msgstr "Показать сведения о программе"
+
+#: printrun\pronterface.py:877
+msgid "&Help"
+msgstr "&Справка"
+
+#: printrun\pronterface.py:908
+msgid "Printrun is a pure Python 3D printing (and other types of CNC) host software."
+msgstr ""
+"Printrun — программа для управления 3D-принтерами и другими станками с ЧПУ, "
+"написанная на Python."
+
+#: printrun\pronterface.py:912
+msgid "%.02fmm of filament have been extruded during prints"
+msgstr "За время печати израсходовано %.02f мм пластика"
+
+#: printrun\pronterface.py:1064
+msgid "Monitor printer status"
+msgstr "Опрос принтера"
+
+#: printrun\pronterface.py:1064
+msgid "Regularly monitor printer temperatures (required to have functional temperature graph or gauges)"
+msgstr ""
+"Регулярно запрашивать температуру у принтера. Это необходимо для работы "
+"графика и индикаторов температуры"
+
+#: printrun\pronterface.py:1065
+msgid "Path to the simarrange binary to use in the STL plater"
+msgstr "Путь к программе simarrange для компоновки STL"
+
+#: printrun\pronterface.py:1065
+msgid "Simarrange command"
+msgstr "Команда simarrange"
+
+#: printrun\pronterface.py:1066
+msgid "Circular build platform"
+msgstr "Круглый стол"
+
+#: printrun\pronterface.py:1066
+msgid "Draw a circular (or oval) build platform instead of a rectangular one"
+msgstr "Отображать круглый или овальный стол вместо прямоугольного"
+
+#: printrun\pronterface.py:1067
+msgid "Extruders count"
+msgstr "Число экструдеров"
+
+#: printrun\pronterface.py:1067
+msgid "Number of extruders"
+msgstr "Количество экструдеров принтера"
+
+#: printrun\pronterface.py:1068
+msgid "Clamp manual moves"
+msgstr "Ограничивать ручное перемещение"
+
+#: printrun\pronterface.py:1068
+msgid "Prevent manual moves from leaving the specified build dimensions"
+msgstr "Запретить выход за заданные границы печати при ручном перемещении"
+
+#: printrun\pronterface.py:1069
+msgid "Display progress on printer"
+msgstr "Ход печати на дисплее принтера"
+
+#: printrun\pronterface.py:1069
+msgid "Show progress on printers display (sent via M117, might not be supported by all printers)"
+msgstr ""
+"Выводить ход печати на дисплей принтера командой M117. Некоторые принтеры её"
+" не поддерживают"
+
+#: printrun\pronterface.py:1070
+msgid "Interval in which pronterface sends the progress to the printer if enabled, in seconds"
+msgstr ""
+"Интервал отправки данных о ходе печати на принтер в секундах, если включён "
+"вывод на дисплей"
+
+#: printrun\pronterface.py:1070
+msgid "Printer progress update interval"
+msgstr "Интервал обновления хода печати"
+
+#: printrun\pronterface.py:1071
+msgid "Display cutting moves"
+msgstr "Показывать резание"
+
+#: printrun\pronterface.py:1071
+msgid "Show moves where spindle is active as printing moves"
+msgstr "Отображать перемещения с включённым шпинделем как печатные"
+
+#: printrun\pronterface.py:1072
+msgid "Interface mode"
+msgstr "Вид интерфейса"
+
+#: printrun\pronterface.py:1072
+msgid ""
+"Standard interface is a one-page, three columns layout with controls/visualization/log\n"
+"Compact mode is a one-page, two columns layout with controls + log/visualization"
+msgstr ""
+"Стандартный вид — три столбца: управление, просмотр и журнал.\n"
+"Компактный вид — два столбца: управление с журналом и просмотр."
+
+#: printrun\pronterface.py:1072 printrun\pronterface.py:1074
+msgid "Standard"
+msgstr "Стандартный"
+
+#: printrun\pronterface.py:1074
+msgid "Controls mode"
+msgstr "Панель управления"
+
+#: printrun\pronterface.py:1074
+msgid "Mini"
+msgstr "Mini"
+
+#: printrun\pronterface.py:1074
+msgid "Standard controls include all controls needed for printer setup and calibration, while Mini controls are limited to the ones needed for daily printing"
+msgstr ""
+"Стандартная панель содержит всё для настройки и калибровки принтера. В "
+"режиме Mini доступны только функции для повседневной печати"
+
+#: printrun\pronterface.py:1075
+msgid "Add a menu to select Slic3r profiles directly from Pronterface"
+msgstr "Добавить меню выбора профилей Slic3r в Pronterface"
+
+#: printrun\pronterface.py:1075
+msgid "Enable Slic3r integration"
+msgstr "Интеграция с Slic3r"
+
+#: printrun\pronterface.py:1076
+msgid "Update Slic3r default presets"
+msgstr "Обновлять профили Slic3r по умолчанию"
+
+#: printrun\pronterface.py:1076
+msgid "When selecting a profile in Slic3r integration menu, also save it as the default Slic3r preset"
+msgstr ""
+"Сохранять выбранный в меню интеграции профиль как профиль Slic3r по "
+"умолчанию"
+
+#: printrun\pronterface.py:1077
+msgid "Main visualization"
+msgstr "Просмотр в главном окне"
+
+#: printrun\pronterface.py:1077
+msgid "None"
+msgstr "None"
+
+#: printrun\pronterface.py:1077
+msgid "Select visualization for main window."
+msgstr "Выберите режим просмотра в главном окне. None отключает просмотр."
+
+#: printrun\pronterface.py:1078
+msgid "Use 3D in GCode viewer window"
+msgstr "3D в окне просмотра G-кода"
+
+#: printrun\pronterface.py:1078
+msgid "Use 3D mode instead of 2D layered mode in the visualization window"
+msgstr ""
+"Использовать трёхмерный вид вместо послойного двумерного в окне просмотра"
+
+#: printrun\pronterface.py:1079
+msgid "3D viewer options"
+msgstr "Параметры 3D-просмотра"
+
+#: printrun\pronterface.py:1080
+msgid "Use a lighter 3D visualization"
+msgstr "Упрощённый 3D-просмотр"
+
+#: printrun\pronterface.py:1080
+msgid "Use a lighter visualization with simple lines instead of extruded paths for 3D viewer"
+msgstr ""
+"Показывать траектории простыми линиями без моделирования толщины пластика"
+
+#: printrun\pronterface.py:1081
+msgid "A perspective view looks more realistic, but is a bit more confusing to navigate"
+msgstr "Перспектива выглядит реалистичнее, но может затруднять навигацию"
+
+#: printrun\pronterface.py:1081
+msgid "Use a perspective view instead of orthographic"
+msgstr "Перспектива вместо ортогональной проекции"
+
+#: printrun\pronterface.py:1082
+msgid "Amount of anti-aliasing samples used in the 3D viewer"
+msgstr "Количество выборок на пиксель при сглаживании в 3D"
+
+#: printrun\pronterface.py:1082
+msgid "Number of anti-aliasing samples"
+msgstr "Число выборок сглаживания"
+
+#: printrun\pronterface.py:1083
+msgid "Track current layer in main 3D view"
+msgstr "Следить за текущим слоем в 3D"
+
+#: printrun\pronterface.py:1083
+msgid "Track the currently printing layer in the main 3D visualization"
+msgstr "Отслеживать печатаемый слой в главном окне 3D-просмотра"
+
+#: printrun\pronterface.py:1084
+msgid "Extrusion width for 3D viewer"
+msgstr "Ширина линии в 3D"
+
+#: printrun\pronterface.py:1084
+msgid "Width of printed path in 3D viewer"
+msgstr "Ширина дорожки пластика при 3D-просмотре"
+
+#: printrun\pronterface.py:1085
+msgid "Height of printed path in 3D viewer"
+msgstr "Высота дорожки пластика при 3D-просмотре"
+
+#: printrun\pronterface.py:1085
+msgid "Layer height for 3D viewer"
+msgstr "Высота слоя в 3D"
+
+#: printrun\pronterface.py:1086
+msgid "Display temperature graph"
+msgstr "Показывать график температур"
+
+#: printrun\pronterface.py:1086
+msgid "Display time-lapse temperature graph"
+msgstr "Показывать изменение температур во времени"
+
+#: printrun\pronterface.py:1087
+msgid "Display graphical gauges for temperatures visualization"
+msgstr "Отображать температуру на графических шкалах"
+
+#: printrun\pronterface.py:1087
+msgid "Display temperature gauges"
+msgstr "Показывать шкалы температур"
+
+#: printrun\pronterface.py:1088
+msgid "Display a checkbox that, when check, locks most of Pronterface"
+msgstr ""
+"Показывать флажок для блокировки большинства элементов управления "
+"Pronterface"
+
+#: printrun\pronterface.py:1088
+msgid "Display interface lock checkbox"
+msgstr "Показывать флажок блокировки"
+
+#: printrun\pronterface.py:1089
+msgid "If lock checkbox is enabled, lock the interface when starting a print"
+msgstr ""
+"Блокировать интерфейс при запуске печати, если доступен флажок блокировки"
+
+#: printrun\pronterface.py:1089
+msgid "Lock interface upon print start"
+msgstr "Блокировать при начале печати"
+
+#: printrun\pronterface.py:1090
+msgid "Regularly update visualization during the load of a G-Code file"
+msgstr "Обновлять вид модели по мере загрузки G-кода"
+
+#: printrun\pronterface.py:1090
+msgid "Update UI during G-Code load"
+msgstr "Обновлять вид при загрузке G-кода"
+
+#: printrun\pronterface.py:1099
+msgid "2D viewer options"
+msgstr "Параметры 2D-просмотра"
+
+#: printrun\pronterface.py:1100
+msgid "Preview extrusion width"
+msgstr "Ширина линии в 2D"
+
+#: printrun\pronterface.py:1100
+msgid "Width of Extrusion in Preview"
+msgstr "Ширина дорожки пластика при предпросмотре"
+
+#: printrun\pronterface.py:1101
+msgid "Fine Grid Spacing"
+msgstr "Шаг мелкой сетки"
+
+#: printrun\pronterface.py:1101
+msgid "Fine grid spacing"
+msgstr "Расстояние между линиями мелкой сетки"
+
+#: printrun\pronterface.py:1102
+msgid "Coarse Grid Spacing"
+msgstr "Шаг крупной сетки"
+
+#: printrun\pronterface.py:1102
+msgid "Coarse grid spacing"
+msgstr "Расстояние между линиями крупной сетки"
+
+#: printrun\pronterface.py:1103
+msgid "General"
+msgstr "Общие"
+
+#: printrun\pronterface.py:1104
+msgid "Background color"
+msgstr "Цвет фона"
+
+#: printrun\pronterface.py:1104
+msgid "Pronterface background color"
+msgstr "Цвет фона Pronterface"
+
+#: printrun\pronterface.py:1105
+msgid "Temperature Graph"
+msgstr "График температур"
+
+#: printrun\pronterface.py:1106
+msgid "Color of the temperature graph background"
+msgstr "Цвет фона графика температур"
+
+#: printrun\pronterface.py:1106
+msgid "Graph background color"
+msgstr "Фон графика"
+
+#: printrun\pronterface.py:1107
+msgid "Color of the temperature graph text"
+msgstr "Цвет текста на графике температур"
+
+#: printrun\pronterface.py:1107
+msgid "Graph text color"
+msgstr "Текст графика"
+
+#: printrun\pronterface.py:1108
+msgid "Color of the temperature graph grid"
+msgstr "Цвет сетки графика температур"
+
+#: printrun\pronterface.py:1108
+msgid "Graph grid color"
+msgstr "Сетка графика"
+
+#: printrun\pronterface.py:1109
+msgid "Color of the temperature graph fan speed line"
+msgstr "Цвет линии скорости вентилятора на графике"
+
+#: printrun\pronterface.py:1109
+msgid "Graph fan line color"
+msgstr "Вентилятор"
+
+#: printrun\pronterface.py:1110
+msgid "Color of the temperature graph bed temperature line"
+msgstr "Цвет линии температуры стола"
+
+#: printrun\pronterface.py:1110
+msgid "Graph bed line color"
+msgstr "Температура стола"
+
+#: printrun\pronterface.py:1111
+msgid "Color of the temperature graph bed temperature target line"
+msgstr "Цвет линии заданной температуры стола"
+
+#: printrun\pronterface.py:1111
+msgid "Graph bed target line color"
+msgstr "Уставка стола"
+
+#: printrun\pronterface.py:1112
+msgid "Color of the temperature graph extruder 0 temperature line"
+msgstr "Цвет линии температуры экструдера 0"
+
+#: printrun\pronterface.py:1112
+msgid "Graph ex0 line color"
+msgstr "Температура экструдера 0"
+
+#: printrun\pronterface.py:1113
+msgid "Color of the temperature graph extruder 0 target temperature line"
+msgstr "Цвет линии заданной температуры экструдера 0"
+
+#: printrun\pronterface.py:1113
+msgid "Graph ex0 target line color"
+msgstr "Уставка экструдера 0"
+
+#: printrun\pronterface.py:1114
+msgid "Color of the temperature graph extruder 1 temperature line"
+msgstr "Цвет линии температуры экструдера 1"
+
+#: printrun\pronterface.py:1114
+msgid "Graph ex1 line color color"
+msgstr "Температура экструдера 1"
+
+#: printrun\pronterface.py:1115
+msgid "Color of the temperature graph extruder 1 temperature target line"
+msgstr "Цвет линии заданной температуры экструдера 1"
+
+#: printrun\pronterface.py:1115
+msgid "Graph ex1 target line color"
+msgstr "Уставка экструдера 1"
+
+#: printrun\pronterface.py:1116
+msgid "3D Viewer"
+msgstr "3D-просмотр"
+
+#: printrun\pronterface.py:1117
+msgid "3D view background color"
+msgstr "Фон 3D-вида"
+
+#: printrun\pronterface.py:1117
+msgid "Color of the 3D view background"
+msgstr "Цвет фона при 3D-просмотре"
+
+#: printrun\pronterface.py:1118
+msgid "3D view travel moves color"
+msgstr "Холостые перемещения"
+
+#: printrun\pronterface.py:1118
+msgid "Color of travel moves in 3D view"
+msgstr "Цвет холостых перемещений в 3D"
+
+#: printrun\pronterface.py:1119
+msgid "3D view print moves color"
+msgstr "Печать инструментом 0"
+
+#: printrun\pronterface.py:1119
+msgid "Color of print moves with tool 0 in 3D view"
+msgstr "Цвет траекторий печати инструментом 0 в 3D"
+
+#: printrun\pronterface.py:1120
+msgid "3D view tool 1 moves color"
+msgstr "Печать инструментом 1"
+
+#: printrun\pronterface.py:1120
+msgid "Color of print moves with tool 1 in 3D view"
+msgstr "Цвет траекторий печати инструментом 1 в 3D"
+
+#: printrun\pronterface.py:1121
+msgid "3D view tool 2 moves color"
+msgstr "Печать инструментом 2"
+
+#: printrun\pronterface.py:1121
+msgid "Color of print moves with tool 2 in 3D view"
+msgstr "Цвет траекторий печати инструментом 2 в 3D"
+
+#: printrun\pronterface.py:1122
+msgid "3D view tool 3 moves color"
+msgstr "Печать инструментом 3"
+
+#: printrun\pronterface.py:1122
+msgid "Color of print moves with tool 3 in 3D view"
+msgstr "Цвет траекторий печати инструментом 3 в 3D"
+
+#: printrun\pronterface.py:1123
+msgid "3D view tool 4 moves color"
+msgstr "Печать инструментом 4"
+
+#: printrun\pronterface.py:1123
+msgid "Color of print moves with tool 4 in 3D view"
+msgstr "Цвет траекторий печати инструментом 4 в 3D"
+
+#: printrun\pronterface.py:1124
+msgid "3D view printed moves color"
+msgstr "Напечатанные участки"
+
+#: printrun\pronterface.py:1124
+msgid "Color of printed moves in 3D view"
+msgstr "Цвет уже напечатанных траекторий в 3D"
+
+#: printrun\pronterface.py:1125
+msgid "3D view current layer moves color"
+msgstr "Текущий слой"
+
+#: printrun\pronterface.py:1125
+msgid "Color of moves in current layer in 3D view"
+msgstr "Цвет траекторий текущего слоя в 3D"
+
+#: printrun\pronterface.py:1126
+msgid "3D view printed current layer moves color"
+msgstr "Напечатанная часть текущего слоя"
+
+#: printrun\pronterface.py:1126
+msgid "Color of already printed moves from current layer in 3D view"
+msgstr "Цвет уже напечатанных траекторий текущего слоя в 3D"
+
+#: printrun\pronterface.py:1127
+msgid "Changing some of these settings might require a restart to get effect"
+msgstr ""
+"Для применения некоторых настроек может потребоваться перезапуск программы"
+
+#: printrun\pronterface.py:1127
+msgid "Note:"
+msgstr "Примечание:"
+
+#: printrun\pronterface.py:1141
+msgid "automatically try to connect to printer on startup"
+msgstr "пытаться подключиться к принтеру при запуске"
+
+#: printrun\pronterface.py:1154 printrun\pronterface.py:1639
+msgid "Failed to load recent files list:"
+msgstr "Не удалось загрузить список недавних файлов:"
+
+#: printrun\pronterface.py:1247
+msgid "SD upload: %04.2f%% |"
+msgstr "Запись на SD: %04.2f%% |"
+
+#: printrun\pronterface.py:1248 printrun\pronterface.py:1253
+msgid " Line# %d of %d lines |"
+msgstr " Строка %d из %d |"
+
+#: printrun\pronterface.py:1250
+msgid "SD printing: %04.2f%% |"
+msgstr "Печать с SD: %04.2f%% |"
+
+#: printrun\pronterface.py:1252
+msgid "Printing: %04.2f%% |"
+msgstr "Печать: %04.2f%% |"
+
+#: printrun\pronterface.py:1255
+msgid " Est: %s of %s remaining | "
+msgstr " Осталось: %s из %s | "
+
+#: printrun\pronterface.py:1257
+msgid " Z: %.3f mm"
+msgstr " Z: %.3f мм"
+
+#: printrun\pronterface.py:1268
+msgid "Warning: The print progress message might be too long to be displayed properly"
+msgstr "Внимание! Сообщение о ходе печати может не поместиться на дисплее"
+
+#: printrun\pronterface.py:1297
+msgid "Locking interface."
+msgstr "Блокировка интерфейса."
+
+#: printrun\pronterface.py:1301
+msgid "Unlocking interface."
+msgstr "Разблокировка интерфейса."
+
+#: printrun\pronterface.py:1316
+msgid "Connecting..."
+msgstr "Подключение..."
+
+#: printrun\pronterface.py:1328
+msgid "Could not parse baud rate: "
+msgstr "Не удалось определить скорость связи: "
+
+#: printrun\pronterface.py:1333 printrun\pronterface.py:1373
+#: printrun\pronterface.py:1393 printrun\pronterface.py:1403
+#: printrun\pronterface.py:1490 printrun\pronterface.py:1715
+msgid "&Pause"
+msgstr "П&ауза"
+
+#: printrun\pronterface.py:1334 printrun\pronterface.py:1374
+#: printrun\pronterface.py:1390 printrun\pronterface.py:1714
+#: printrun\pronterface.py:1864
+msgid "&Print"
+msgstr "П&ечать"
+
+#: printrun\pronterface.py:1354
+msgid "Disconnected."
+msgstr "Соединение закрыто."
+
+#: printrun\pronterface.py:1383
+msgid "Reset."
+msgstr "Сброс выполнен."
+
+#: printrun\pronterface.py:1384
+msgid "Are you sure you want to reset the printer?"
+msgstr "Перезагрузить контроллер принтера?"
+
+#: printrun\pronterface.py:1384
+msgid "Reset?"
+msgstr "Сброс?"
+
+#: printrun\pronterface.py:1405
+msgid "Restart"
+msgstr "Заново"
+
+#: printrun\pronterface.py:1439
+msgid "Enter a target filename in 8.3 format:"
+msgstr "Введите имя файла назначения в формате 8.3:"
+
+#: printrun\pronterface.py:1439
+msgid "Pick SD filename"
+msgstr "Имя файла на SD-карте"
+
+#: printrun\pronterface.py:1457
+msgid "File upload complete"
+msgstr "Запись файла завершена"
+
+#: printrun\pronterface.py:1464
+msgid "Print paused at: %s"
+msgstr "Печать приостановлена в %s"
+
+#: printrun\pronterface.py:1478
+msgid "Resume"
+msgstr "Продолжить"
+
+#: printrun\pronterface.py:1481
+msgid "Resuming."
+msgstr "Возобновление печати."
+
+#: printrun\pronterface.py:1510
+msgid "Pick SD file"
+msgstr "Выбор файла на SD-карте"
+
+#: printrun\pronterface.py:1510
+msgid "Select the file to print"
+msgstr "Выберите файл для печати"
+
+#: printrun\pronterface.py:1545
+msgid "Running "
+msgstr "Запуск "
+
+#: printrun\pronterface.py:1554
+msgid "Failed to execute slicing software: "
+msgstr "Не удалось запустить слайсер: "
+
+#: printrun\pronterface.py:1561
+msgid "Slicing..."
+msgstr "Нарезка..."
+
+#: printrun\pronterface.py:1575
+msgid "Cancel"
+msgstr "Отмена"
+
+#: printrun\pronterface.py:1577
+msgid "Slicing "
+msgstr "Нарезка "
+
+#: printrun\pronterface.py:1615
+msgid "OBJ, STL, and GCODE files (*.gcode;*.gco;*.g;*.stl;*.STL;*.obj;*.OBJ)|*.gcode;*.gco;*.g;*.stl;*.STL;*.obj;*.OBJ|GCODE files (*.gcode;*.gco;*.g)|*.gcode;*.gco;*.g|OBJ, STL files (*.stl;*.STL;*.obj;*.OBJ)|*.stl;*.STL;*.obj;*.OBJ|All Files (*.*)|*.*"
+msgstr ""
+"Модели OBJ, STL и G-код "
+"(*.gcode;*.gco;*.g;*.stl;*.STL;*.obj;*.OBJ)|*.gcode;*.gco;*.g;*.stl;*.STL;*.obj;*.OBJ|Файлы"
+" G-кода (*.gcode;*.gco;*.g)|*.gcode;*.gco;*.g|Модели OBJ и STL "
+"(*.stl;*.STL;*.obj;*.OBJ)|*.stl;*.STL;*.obj;*.OBJ|Все файлы (*.*)|*.*"
+
+#: printrun\pronterface.py:1648
+msgid "Could not update recent files list:"
+msgstr "Не удалось обновить список недавних файлов:"
+
+#: printrun\pronterface.py:1685
+msgid "Loading %s: %d layers loaded (%d lines)"
+msgstr "Загрузка %s. Загружено слоёв: %d (строк: %d)"
+
+#: printrun\pronterface.py:1694
+msgid "Loading %s..."
+msgstr "Загрузка %s..."
+
+#: printrun\pronterface.py:1708
+msgid "Pronterface - %s"
+msgstr "Pronterface — %s"
+
+#: printrun\pronterface.py:1709
+msgid "Loaded %s, %d lines"
+msgstr "Загружен файл %s, строк: %d"
+
+#: printrun\pronterface.py:1713
+msgid "Load File"
+msgstr "Открыть"
+
+#: printrun\pronterface.py:1736
+msgid ""
+"\n"
+"WARNING: Currently loaded spool for extruder "
+msgstr ""
+"\n"
+"ВНИМАНИЕ! На катушке экструдера "
+
+#: printrun\pronterface.py:1737
+msgid ""
+"%d will likely run out of filament during the print.\n"
+msgstr "%d может не хватить пластика до конца печати.\n"
+
+#: printrun\pronterface.py:1745
+msgid "%s of filament used in this print"
+msgstr "Расход пластика на печать: %s"
+
+#: printrun\pronterface.py:1758
+msgid "Using spool '%s' (%s of filament will remain)"
+msgstr "Катушка «%s» (останется пластика: %s)"
+
+#: printrun\pronterface.py:1763
+msgid "The print goes:"
+msgstr "Габариты печати:"
+
+#: printrun\pronterface.py:1764
+msgid "- from %.2f mm to %.2f mm in X and is %.2f mm wide"
+msgstr "- по X от %.2f мм до %.2f мм, ширина %.2f мм"
+
+#: printrun\pronterface.py:1765
+msgid "- from %.2f mm to %.2f mm in Y and is %.2f mm deep"
+msgstr "- по Y от %.2f мм до %.2f мм, глубина %.2f мм"
+
+#: printrun\pronterface.py:1766
+msgid "- from %.2f mm to %.2f mm in Z and is %.2f mm high"
+msgstr "- по Z от %.2f мм до %.2f мм, высота %.2f мм"
+
+#: printrun\pronterface.py:1829
+msgid "Save as"
+msgstr "Сохранить как"
+
+#: printrun\pronterface.py:1830
+msgid "GCODE files (*.gcode;*.gco;*.g)|*.gcode;*.gco;*.g|All Files (*.*)|*.*"
+msgstr ""
+"Файлы G-кода (*.gcode;*.gco;*.g)|*.gcode;*.gco;*.g|Все файлы (*.*)|*.*"
+
+#: printrun\pronterface.py:1834
+msgid "G-Code successfully saved to %s"
+msgstr "G-код сохранён в %s"
+
+#: printrun\pronterface.py:1869
+msgid "Printer is now online."
+msgstr "Принтер на связи."
+
+#: printrun\pronterface.py:1874
+msgid "Dis&connect"
+msgstr "От&ключить"
+
+#: printrun\pronterface.py:1875
+msgid "Disconnect from the printer"
+msgstr "Отключиться от принтера"
+
+#: printrun\pronterface.py:2004
+msgid "Heater%s:"
+msgstr "Сопло%s:"
+
+#: printrun\pronterface.py:2127
+msgid "Click to add new custom button"
+msgstr "Добавить свою кнопку"
+
+#: printrun\pronterface.py:2133
+msgid "Execute command: "
+msgstr "Выполнить команду: "
+
+#: printrun\pronterface.py:2152
+msgid "Defines custom button. Usage: button <num> \"title\" [/c \"colour\"] command"
+msgstr ""
+"Создать свою кнопку. Формат: button <номер> \"название\" [/c \"цвет\"] "
+"команда"
+
+#: printrun\pronterface.py:2174
+msgid "Custom button number should be between 0 and 63"
+msgstr "Номер кнопки должен быть от 0 до 63"
+
+#: printrun\pronterface.py:2260
+msgid "Edit custom button '%s'"
+msgstr "Изменить кнопку «%s»"
+
+#: printrun\pronterface.py:2262
+msgid "Move left <<"
+msgstr "Влево <<"
+
+#: printrun\pronterface.py:2265
+msgid "Move right >>"
+msgstr "Вправо >>"
+
+#: printrun\pronterface.py:2271
+msgid "Remove custom button '%s'"
+msgstr "Удалить кнопку «%s»"
+
+#: printrun\pronterface.py:2274
+msgid "Add custom button"
+msgstr "Добавить кнопку"
+
+#: printrun\pronterface.py:2382
+msgid "Failed to handle button"
+msgstr "Ошибка обработки кнопки"
+
+#: printrun\pronterface.py:2395
+msgid "Do you want to erase the macro?"
+msgstr "Удалить макрос?"
+
+#: printrun\pronterface.py:2399
+msgid "Cancelled."
+msgstr "Отменено."
+
+#: printrun\pronterface.py:2417
+msgid "Enter macro name"
+msgstr "Введите имя макроса"
+
+#: printrun\pronterface.py:2420
+msgid "Macro name:"
+msgstr "Имя макроса:"
+
+#: printrun\pronterface.py:2456
+msgid "Macro name may contain only ASCII alphanumeric symbols and underscores"
+msgstr ""
+"В имени макроса допустимы только латинские буквы, цифры и знак подчёркивания"
+
+#: printrun\pronterface.py:2459
+msgid "Name '%s' is being used by built-in command"
+msgstr "Имя «%s» занято встроенной командой"
+
+#: printrun\rpc.py:39
+msgid "RPC server bound on non-default port %d"
+msgstr "Сервер RPC использует нестандартный порт %d"
+
+#: printrun\settings.py:39
+msgid "Default: "
+msgstr "По умолчанию: "
+
+#: printrun\settings.py:40
+msgid "(Control-doubleclick to reset to default value)"
+msgstr "(Ctrl + двойной щелчок для сброса к значению по умолчанию)"
+
+#: printrun\settings.py:160
+msgid "Choose Directory..."
+msgstr "Выбрать папку..."
+
+#: printrun\settings.py:343
+msgid "Width:"
+msgstr "Ширина:"
+
+#: printrun\settings.py:346
+msgid "Depth:"
+msgstr "Глубина:"
+
+#: printrun\settings.py:349
+msgid "Height:"
+msgstr "Высота:"
+
+#: printrun\settings.py:352
+msgid "X Offset:"
+msgstr "Сдвиг X:"
+
+#: printrun\settings.py:355
+msgid "Y Offset:"
+msgstr "Сдвиг Y:"
+
+#: printrun\settings.py:358
+msgid "Z Offset:"
+msgstr "Сдвиг Z:"
+
+#: printrun\settings.py:361
+msgid "X Home Pos.:"
+msgstr "Исх. X:"
+
+#: printrun\settings.py:364
+msgid "Y Home Pos.:"
+msgstr "Исх. Y:"
+
+#: printrun\settings.py:367
+msgid "Z Home Pos.:"
+msgstr "Исх. Z:"
+
+#: printrun\settings.py:383
+msgid "Port used to communicate with printer"
+msgstr "Порт для связи с принтером"
+
+#: printrun\settings.py:383
+msgid "Serial Port:"
+msgstr "Последовательный порт:"
+
+#: printrun\settings.py:384
+msgid "Baud Rate:"
+msgstr "Скорость (бод):"
+
+#: printrun\settings.py:384
+msgid "Communications Speed"
+msgstr "Скорость связи с принтером"
+
+#: printrun\settings.py:385
+msgid "TCP Streaming Mode:"
+msgstr "Потоковый режим TCP:"
+
+#: printrun\settings.py:386
+msgid "When using a TCP connection to the printer, the streaming mode will not wait for acks from the printer to send new commands.This will break things such as ETA prediction, but can result in smoother prints."
+msgstr ""
+"При подключении по TCP команды отправляются без ожидания подтверждения от "
+"принтера. Печать может идти плавнее, но оценка оставшегося времени и "
+"некоторые другие функции перестанут работать."
+
+#: printrun\settings.py:388
+msgid "Enable RPC server to allow remotely querying print status"
+msgstr "Включить сервер RPC для удалённого запроса состояния печати"
+
+#: printrun\settings.py:388
+msgid "RPC Server:"
+msgstr "Сервер RPC:"
+
+#: printrun\settings.py:389
+msgid "DTR:"
+msgstr "DTR:"
+
+#: printrun\settings.py:389
+msgid "Disabling DTR would prevent Arduino (RAMPS) from resetting upon connection"
+msgstr ""
+"Отключение DTR предотвращает перезагрузку Arduino (RAMPS) при подключении"
+
+#: printrun\settings.py:391
+msgid "Custom device pattern: for example /dev/3DP_* "
+msgstr "Свой шаблон имени устройства, например /dev/3DP_* "
+
+#: printrun\settings.py:391
+msgid "Device Name Pattern:"
+msgstr "Шаблон имени устройства:"
+
+#: printrun\settings.py:392
+msgid "Bed Temperature for ABS:"
+msgstr "Стол для ABS:"
+
+#: printrun\settings.py:392
+msgid "Heated Build Platform temp for ABS (deg C)"
+msgstr "Температура стола для ABS (°C)"
+
+#: printrun\settings.py:393
+msgid "Bed Temperature for PLA:"
+msgstr "Стол для PLA:"
+
+#: printrun\settings.py:393
+msgid "Heated Build Platform temp for PLA (deg C)"
+msgstr "Температура стола для PLA (°C)"
+
+#: printrun\settings.py:394
+msgid "Extruder Temperature for ABS:"
+msgstr "Экструдер для ABS:"
+
+#: printrun\settings.py:394
+msgid "Extruder temp for ABS (deg C)"
+msgstr "Температура экструдера для ABS (°C)"
+
+#: printrun\settings.py:395
+msgid "Extruder Temperature for PLA:"
+msgstr "Экструдер для PLA:"
+
+#: printrun\settings.py:395
+msgid "Extruder temp for PLA (deg C)"
+msgstr "Температура экструдера для PLA (°C)"
+
+#: printrun\settings.py:396
+msgid "Feedrate for Control Panel Moves in X and Y (mm/min)"
+msgstr "Скорость перемещения по X и Y с панели управления (мм/мин)"
+
+#: printrun\settings.py:396
+msgid "X && Y Manual Feedrate:"
+msgstr "Ручное перемещение X и Y:"
+
+#: printrun\settings.py:397
+msgid "Feedrate for Control Panel Moves in Z (mm/min)"
+msgstr "Скорость перемещения по Z с панели управления (мм/мин)"
+
+#: printrun\settings.py:397
+msgid "Z Manual Feedrate:"
+msgstr "Ручное перемещение Z:"
+
+#: printrun\settings.py:398
+msgid "E Manual Feedrate:"
+msgstr "Ручная подача E:"
+
+#: printrun\settings.py:398
+msgid "Feedrate for Control Panel Moves in Extrusions (mm/min)"
+msgstr "Скорость подачи пластика с панели управления (мм/мин)"
+
+#: printrun\settings.py:405
+msgid "Path to Slicer:"
+msgstr "Путь к слайсеру:"
+
+#: printrun\settings.py:405
+msgid "Path to slicer"
+msgstr "Путь к исполняемому файлу слайсера"
+
+#: printrun\settings.py:407
+msgid "Slice Command:"
+msgstr "Команда нарезки:"
+
+#: printrun\settings.py:407
+msgid "Slice command"
+msgstr "Команда для запуска нарезки"
+
+#: printrun\settings.py:408
+msgid "Slice settings command"
+msgstr "Команда для открытия настроек слайсера"
+
+#: printrun\settings.py:408
+msgid "Slicer options Command:"
+msgstr "Настройка слайсера:"
+
+#: printrun\settings.py:409
+msgid "Executable to run when the print is started"
+msgstr "Программа, запускаемая при начале печати"
+
+#: printrun\settings.py:409
+msgid "Start Command:"
+msgstr "При начале печати:"
+
+#: printrun\settings.py:410
+msgid "Executable to run when the print is finished"
+msgstr "Программа, запускаемая по завершении печати"
+
+#: printrun\settings.py:410
+msgid "Final Command:"
+msgstr "После печати:"
+
+#: printrun\settings.py:411
+msgid "Error Command:"
+msgstr "При ошибке:"
+
+#: printrun\settings.py:411
+msgid "Executable to run when an error occurs"
+msgstr "Программа, запускаемая при возникновении ошибки"
+
+#: printrun\settings.py:412
+msgid "Log Path:"
+msgstr "Файл журнала:"
+
+#: printrun\settings.py:413
+msgid "Path to the log file. If the path is a directory the file will be named 'printrun.log'"
+msgstr "Путь к файлу журнала. Если указана папка, файл получит имя printrun.log."
+
+#: printrun\settings.py:414
+msgid "Duplicate log messages to stdout"
+msgstr "Дублировать сообщения журнала в стандартный поток вывода (stdout)"
+
+#: printrun\settings.py:414
+msgid "Log to console:"
+msgstr "Выводить журнал в консоль:"
+
+#: printrun\settings.py:484
+msgid "Failed to run callback after setting '%s':"
+msgstr "Ошибка обработчика после изменения параметра «%s»:"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:60
+msgid "Add a new spool"
+msgstr "Добавить катушку"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:62
+msgid "Edit the selected spool"
+msgstr "Изменить выбранную катушку"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:65
+msgid "Delete the selected spool"
+msgstr "Удалить выбранную катушку"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:97
+msgid "Spool List"
+msgstr "Список катушек"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:131
+msgid "Could not load the spool. No spool selected."
+msgstr "Выберите катушку для установки."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:140
+msgid "Spool '%s' is already loaded for Extruder %d."
+msgstr "Катушка «%s» уже установлена на экструдер %d."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:150
+msgid "Loaded spool '%s' for Extruder %d."
+msgstr "Катушка «%s» установлена на экструдер %d."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:161
+msgid "Unloaded spool from Extruder %d."
+msgstr "Катушка снята с экструдера %d."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:165
+msgid "There is no spool loaded for Extruder %d."
+msgstr "На экструдере %d нет катушки."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:174
+msgid "Could not edit the spool. No spool selected."
+msgstr "Выберите катушку для изменения."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:190
+msgid "Could not delete the spool. No spool selected."
+msgstr "Выберите катушку для удаления."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:197
+msgid "Are you sure you want to delete the '%s' spool?"
+msgstr "Удалить катушку «%s»?"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:198
+msgid "Delete Spool"
+msgstr "Удаление катушки"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:207
+msgid "Deleted spool '%s'."
+msgstr "Катушка «%s» удалена."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:220
+msgid "Spool"
+msgstr "Катушка"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:221
+msgid "Filament"
+msgstr "Пластик"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:287
+msgid ""
+"Name:\n"
+"Remaining filament:"
+msgstr ""
+"Название:\n"
+"Остаток пластика:"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:296
+msgid "Load selected spool for Extruder %d"
+msgstr "Установить выбранную катушку на экструдер %d"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:297
+msgid "Unload"
+msgstr "Снять"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:300
+msgid "Unload the spool for Extruder %d"
+msgstr "Снять катушку с экструдера %d"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:316
+msgid "Spool for Extruder %d:"
+msgstr "Катушка экструдера %d:"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:349
+msgid "A spool with the name '%s'' already exists."
+msgstr "Катушка с именем «%s» уже существует."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:351
+msgid "Do you wish to overwrite it?"
+msgstr "Перезаписать её?"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:352
+msgid "Overwrite"
+msgstr "Перезаписать"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:364
+msgid "Value contains a comma, please use a point for decimal values: %s"
+msgstr "Вместо запятой используйте десятичную точку: %s"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:371
+msgid "Unrecognized number: %s"
+msgstr "Не удалось распознать число: %s"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:382
+msgid "Add Spool"
+msgstr "Добавить катушку"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:398
+msgid "Default Spool"
+msgstr "Стандартная катушка"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:398
+#: printrun\spoolmanager\spoolmanager_gui.py:566
+msgid "Name:"
+msgstr "Название:"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:399
+msgid "Diameter:"
+msgstr "Диаметр:"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:400
+msgid "Typically, either 1.75 mm or 2.85 mm"
+msgstr "Обычно 1,75 мм или 2,85 мм"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:401
+msgid "Weight:"
+msgstr "Масса:"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:402
+msgid "Density:"
+msgstr "Плотность:"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:403
+msgid ""
+"Typical densities are 1.25 g/cm^3 for PLA,\n"
+"1.27 g/cm^3 for PETG or 1.08 g/cm^3 for ABS"
+msgstr ""
+"Типичная плотность PLA — 1,25 г/см³,\n"
+"PETG — 1,27 г/см³, ABS — 1,08 г/см³"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:471
+#: printrun\spoolmanager\spoolmanager_gui.py:684
+msgid "ERROR: Unrecognized length: %s."
+msgstr "ОШИБКА: не удалось распознать длину: %s."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:478
+#: printrun\spoolmanager\spoolmanager_gui.py:691
+msgid "ERROR: Length is zero or negative: %.2f."
+msgstr "ОШИБКА: длина должна быть больше нуля. Получено: %.2f."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:498
+msgid "Added new spool '%s'"
+msgstr "Добавлена катушка «%s»"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:499
+#: printrun\spoolmanager\spoolmanager_gui.py:724
+msgid " with %.2f mm of remaining filament."
+msgstr " с остатком пластика %.2f мм."
+
+#: printrun\spoolmanager\spoolmanager_gui.py:552
+msgid "Edit Spool"
+msgstr "Изменить катушку"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:572
+msgid "Remaining filament:"
+msgstr "Остаток пластика:"
+
+#: printrun\spoolmanager\spoolmanager_gui.py:723
+msgid "Edited spool '%s'"
+msgstr "Изменена катушка «%s»"
+
+#: printrun\stlplater.py:45
+msgid "Could not load 3D viewer for plater:"
+msgstr "Не удалось запустить 3D-просмотр в компоновщике:"
+
+#: printrun\stlplater.py:218
+msgid "STL files (*.stl;*.STL)|*.stl;*.STL|OpenSCAD files (*.scad)|*.scad"
+msgstr "Файлы STL (*.stl;*.STL)|*.stl;*.STL|Файлы OpenSCAD (*.scad)|*.scad"
+
+#: printrun\stlplater.py:219
+msgid "STL files (*.stl;*.STL)|*.stl;*.STL"
+msgstr "Файлы STL (*.stl;*.STL)|*.stl;*.STL"
+
+#: printrun\stlplater.py:274
+msgid "Cutting %s alongside %s axis"
+msgstr "Разрезание модели %s по оси %s"
+
+#: printrun\stlplater.py:319
+msgid "Skipping %s for rebase search"
+msgstr "Пропуск %s при поиске основания"
+
+#: printrun\stlplater.py:327
+msgid "Rebasing %s"
+msgstr "Смена основания модели %s"
+
+#: printrun\stlplater.py:356
+msgid "Loading STL file failed"
+msgstr "Не удалось загрузить файл STL"
+
+#: printrun\stlplater.py:357 printrun\stlplater.py:367
+msgid "Error:"
+msgstr "Ошибка:"
+
+#: printrun\stlplater.py:360
+msgid "Loading STL file failed:"
+msgstr "Не удалось загрузить файл STL:"
+
+#: printrun\stlplater.py:366
+msgid "Loading OpenSCAD file failed"
+msgstr "Не удалось загрузить файл OpenSCAD"
+
+#: printrun\stlplater.py:370
+msgid "Loading OpenSCAD file failed:"
+msgstr "Не удалось загрузить файл OpenSCAD:"
+
+#: printrun\stlplater.py:401
+msgid "Couldn't load non-existing file %s"
+msgstr "Файл %s не существует. Загрузка невозможна"
+
+#: printrun\stlplater.py:451
+msgid "Wrote plate to %s"
+msgstr "Компоновка сохранена в %s"
+
+#: printrun\stlplater.py:458
+msgid "Failed to use simarrange for plating, falling back to the standard method. The error was: "
+msgstr ""
+"Не удалось разместить модели через simarrange. Применяется стандартный "
+"способ. Ошибка: "
+
+#: printrun\stlplater.py:466
+msgid "Autoplating using simarrange"
+msgstr "Авторазмещение с помощью simarrange"
+
+#: printrun\stlplater.py:481
+msgid "Plate full, please remove some objects"
+msgstr "Стол заполнен. Удалите часть объектов"
+
+#: printrun\stlplater.py:498
+msgid "simarrange failed"
+msgstr "Ошибка simarrange"
+
+#: printrun\stltool.py:175
+msgid "Not an ascii stl solid - attempting to parse as binary"
+msgstr "Файл STL не в формате ASCII. Попытка чтения в двоичном формате"
+
+#: printrun\utils.py:294
+msgid "Color must be specified as #RGB"
+msgstr "Задайте цвет в формате #RGB"
+
+#: printrun\utils.py:300
+msgid "Color must be specified as #RGBA"
+msgstr "Задайте цвет в формате #RGBA"
+
+#: pronsole.py:58
+msgid "Caught an exception, exiting:"
+msgstr "Ошибка, программа завершает работу:"
