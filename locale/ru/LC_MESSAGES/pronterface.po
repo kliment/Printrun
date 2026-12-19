@@ -41,6 +41,16 @@ msgstr "Файлы G-кода"
 msgid "G-Code Plate Builder"
 msgstr "Компоновка G-кода на столе"
 
+#: printrun\gcodeplater.py:104
+msgid ""
+"3D visualisation failed to open.\n"
+"2D visualisation is unfortunately not yet implemented.\n"
+"Click 'OK' to exit."
+msgstr ""
+"Не удалось открыть 3D-вид.\n"
+"2D-вид пока не поддерживается.\n"
+"Для выхода нажмите «ОК»."
+
 #: printrun\gcodeplater.py:207 printrun\gcodeplater.py:248
 msgid "Exported merged G-Codes to %s"
 msgstr "Объединённый G-код сохранён в %s"
@@ -164,6 +174,10 @@ msgstr "Температура стола [B]"
 msgid "Switch Heated Bed On"
 msgstr "Включить нагрев стола"
 
+#: printrun\gui\controls.py:169
+msgid "user"
+msgstr "вручную"
+
 #: printrun\gui\controls.py:177
 msgid "Print speed:"
 msgstr "Скорость:"
@@ -251,6 +265,38 @@ msgstr "Максимальная скорость по оси Z (мм/мин)"
 #: printrun\gui\graph.py:27
 msgid "Temperature graph"
 msgstr "График температур"
+
+#: printrun\gui\graph.py:172
+msgid "Graph offline"
+msgstr "График отключён"
+
+#: printrun\gui\graph.py:310
+msgid "Fan"
+msgstr "Вент."
+
+#: printrun\gui\graph.py:314
+msgid "Bed"
+msgstr "Стол"
+
+#: printrun\gui\graph.py:318
+msgid "Bed Target"
+msgstr "Цель стола"
+
+#: printrun\gui\graph.py:322
+msgid "Ex0"
+msgstr "Э0"
+
+#: printrun\gui\graph.py:326
+msgid "Ex0 Target"
+msgstr "Цель Э0"
+
+#: printrun\gui\graph.py:330
+msgid "Ex1"
+msgstr "Э1"
+
+#: printrun\gui\graph.py:334
+msgid "Ex1 Target"
+msgstr "Цель Э1"
 
 #: printrun\gui\log.py:32
 msgid ""
@@ -372,9 +418,26 @@ msgstr ""
 "Просмотр и редактирование\n"
 "слоёв загруженного файла"
 
+#: printrun\gui\widgets.py:61
+msgid "Add"
+msgstr "Добавить"
+
+#: printrun\gui\widgets.py:61
+msgid "Save"
+msgstr "Сохранить"
+
 #: printrun\gui\widgets.py:72
 msgid "Find..."
 msgstr "Найти..."
+
+#: printrun\gui\widgets.py:82
+#, python-format
+msgid "Macro %s"
+msgstr "Макрос %s"
+
+#: printrun\gui\widgets.py:155
+msgid "Info!"
+msgstr "Сведения"
 
 #: printrun\gui\widgets.py:182
 msgid "No content to search."
@@ -540,6 +603,10 @@ msgstr "+ Добавить модель"
 msgid "Auto Arrange"
 msgstr "Разместить автоматически"
 
+#: printrun\objectplater.py:57
+msgid "Models"
+msgstr "Модели"
+
 #: printrun\objectplater.py:59
 msgid "Clear All"
 msgstr "Очистить всё"
@@ -555,6 +622,10 @@ msgstr "Опустить на стол"
 #: printrun\objectplater.py:75
 msgid "Put at Center"
 msgstr "По центру"
+
+#: printrun\objectplater.py:80
+msgid "Selection"
+msgstr "Выделение"
 
 #: printrun\objectplater.py:80
 msgid "Delete"
@@ -1954,6 +2025,14 @@ msgstr "Записать на SD"
 msgid "SD Print"
 msgstr "Печать с SD"
 
+#: printrun\pronterface.py:667
+msgid ""
+"Mousewheel zooms the display\n"
+"Shift / Mousewheel scrolls layers"
+msgstr ""
+"Колесо мыши меняет масштаб\n"
+"Shift + колесо мыши переключает слои"
+
 #: printrun\pronterface.py:696
 msgid "Manual move outside of the build volume prevented (see the \"Clamp manual moves\" option)."
 msgstr ""
@@ -2917,6 +2996,10 @@ msgstr "По умолчанию: "
 #: printrun\settings.py:40
 msgid "(Control-doubleclick to reset to default value)"
 msgstr "(Ctrl + двойной щелчок для сброса к значению по умолчанию)"
+
+#: printrun\settings.py:145
+msgid "Browse"
+msgstr "Обзор"
 
 #: printrun\settings.py:160
 msgid "Choose Directory..."
