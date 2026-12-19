@@ -56,12 +56,30 @@ def get_space(key: str) -> int:
         return 0
 
 
+def localize_button(button):
+    """Fall back to the application catalog when wx lacks a stock translation."""
+    labels = {"Cancel": _("Cancel"), "Save": _("Save"), "Add": _("Add"),
+              "Edit": _("Edit"), "Delete": _("Delete"), "Close": _("Close")}
+    label = button.GetLabelText()
+    if label in labels and labels[label] != label:
+        button.SetLabel(labels[label])
+    return button
+
+
+def ok_cancel_sizer(dialog):
+    sizer = dialog.CreateButtonSizer(wx.OK | wx.CANCEL)
+    cancel = dialog.FindWindow(wx.ID_CANCEL)
+    if cancel:
+        localize_button(cancel)
+    return sizer
+
+
 class MacroEditor(wx.Dialog):
     """Really simple editor to edit macro definitions"""
 
     def __init__(self, macro_name, definition, callback, gcode = False):
         self.indent_chars = "  "
-        title = "%s" if gcode else "Macro %s"
+        title = "%s" if gcode else _("Macro %s")
         self.gcode = gcode
         self.fr_settings = (False, False, True, '')
 
@@ -95,10 +113,10 @@ class MacroEditor(wx.Dialog):
         topsizer.Add(panel, 1, wx.EXPAND | wx.ALL, get_space('none'))
         # No StaticLine in this case bc the TextCtrl acts as a divider
         btnsizer = wx.StdDialogButtonSizer()
-        self.savebtn = wx.Button(self, wx.ID_SAVE)
+        self.savebtn = localize_button(wx.Button(self, wx.ID_SAVE))
         self.savebtn.SetDefault()
         self.savebtn.Bind(wx.EVT_BUTTON, self.on_save)
-        self.cancelbtn = wx.Button(self, wx.ID_CANCEL)
+        self.cancelbtn = localize_button(wx.Button(self, wx.ID_CANCEL))
         self.cancelbtn.Bind(wx.EVT_BUTTON, self.on_close)
         btnsizer.AddButton(self.savebtn)
         btnsizer.AddButton(self.cancelbtn)
@@ -134,7 +152,7 @@ class MacroEditor(wx.Dialog):
 
     def ShowMessage(self, event, message):
         dlg = wx.MessageDialog(self, message,
-                               "Info!", wx.OK | wx.ICON_INFORMATION)
+                               _("Info!"), wx.OK | wx.ICON_INFORMATION)
         dlg.ShowModal()
         dlg.Destroy()
 
@@ -507,7 +525,7 @@ class PronterOptionsDialog(wx.Dialog):
         topsizer = wx.BoxSizer(wx.VERTICAL)
         topsizer.Add(notebook, 1, wx.EXPAND | wx.ALL, get_space('minor'))
         topsizer.Add(wx.StaticLine(self, -1, style = wx.LI_HORIZONTAL), 0, wx.EXPAND)
-        topsizer.Add(self.CreateButtonSizer(wx.OK | wx.CANCEL), 0, wx.ALIGN_RIGHT | wx.ALL, get_space('stddlg'))
+        topsizer.Add(ok_cancel_sizer(self), 0, wx.ALIGN_RIGHT | wx.ALL, get_space('stddlg'))
         self.SetSizer(topsizer)
         self.Fit()
         self.CentreOnParent()
@@ -579,7 +597,7 @@ class ButtonEdit(wx.Dialog):
         topsizer = wx.BoxSizer(wx.VERTICAL)
         topsizer.Add(panel, 0, wx.EXPAND | wx.ALL, get_space('major'))
         topsizer.Add(wx.StaticLine(self, -1, style = wx.LI_HORIZONTAL), 0, wx.EXPAND)
-        topsizer.Add(self.CreateButtonSizer(wx.OK | wx.CANCEL), 0, wx.ALIGN_RIGHT | wx.ALL, get_space('stddlg'))
+        topsizer.Add(ok_cancel_sizer(self), 0, wx.ALIGN_RIGHT | wx.ALL, get_space('stddlg'))
         self.SetSizer(topsizer)
         topsizer.Fit(self)
         self.CentreOnParent()

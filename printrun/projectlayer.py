@@ -25,7 +25,7 @@ import copy
 import re
 from collections import OrderedDict
 import math
-from printrun.gui.widgets import get_space
+from printrun.gui.widgets import get_space, localize_button
 from .utils import install_locale
 
 # Set up Internationalization using gettext
@@ -599,7 +599,7 @@ class SettingsFrame(wx.Dialog):
         self.panel.SetSizerAndFit(vbox)
 
         reset_button = wx.Button(self, -1, label=_("Reset"))
-        close_button = wx.Button(self, wx.ID_CLOSE)
+        close_button = localize_button(wx.Button(self, wx.ID_CLOSE))
         bottom_button_sizer = wx.BoxSizer(wx.HORIZONTAL)
         bottom_button_sizer.Add(reset_button, 0)
         bottom_button_sizer.AddStretchSpacer(1)

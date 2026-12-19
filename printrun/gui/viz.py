@@ -54,6 +54,9 @@ class NoVizWindow:
     def Destroy(self):
         pass
 
+    def DestroyLater(self):
+        pass
+
 class VizPane(wx.BoxSizer):
 
     def __init__(self, root, parentpanel = None):
@@ -63,7 +66,8 @@ class VizPane(wx.BoxSizer):
             root.gviz = NoViz()
             root.gwindow = NoVizWindow()
             return
-        use2dview = root.settings.mainviz == "2D"
+        # A legacy translated value from a different locale must still open a pane.
+        use2dview = root.settings.mainviz != "3D"
         if root.settings.mainviz == "3D":
             try:
                 import printrun.gcview

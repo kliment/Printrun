@@ -49,7 +49,7 @@ except:
     logging.error(_("WX >= 4 is not installed. This program requires WX >= 4 to run."))
     raise
 
-from .gui.widgets import SpecialButton, MacroEditor, PronterOptions, ButtonEdit, get_space
+from .gui.widgets import SpecialButton, MacroEditor, PronterOptions, ButtonEdit, get_space, ok_cancel_sizer
 
 winsize = (800, 500)
 layerindex = 0
@@ -664,7 +664,7 @@ class PronterWindow(MainWindow, pronsole.pronsole):
     def show_viz_window(self, event):
         if self.fgcode:
             self.gwindow.Show(True)
-            self.gwindow.SetToolTip(wx.ToolTip("Mousewheel zooms the display\nShift / Mousewheel scrolls layers"))
+            self.gwindow.SetToolTip(wx.ToolTip(_("Mousewheel zooms the display\nShift / Mousewheel scrolls layers")))
             self.gwindow.Raise()
 
     def setfeeds(self, e):
@@ -1088,10 +1088,14 @@ Printrun. If not, see <http://www.gnu.org/licenses/>."""
         self.settings._add(BooleanSetting("cutting_as_extrusion", True, _("Display cutting moves"), _("Show moves where spindle is active as printing moves"), "Printer"))
         self.settings._add(ComboSetting("uimode", _("Standard"), [_("Standard"), _("Compact"), ], _("Interface mode"), _("Standard interface is a one-page, three columns layout with controls/visualization/log\nCompact mode is a one-page, two columns layout with controls + log/visualization"), "UI"), self.on_ui_reload)
         # self.settings._add(ComboSetting("uimode", _("Standard"), [_("Standard"), _("Compact"), _("Tabbed"), _("Tabbed with platers")], _("Interface mode"), _("Standard interface is a one-page, three columns layout with controls/visualization/log\nCompact mode is a one-page, two columns layout with controls + log/visualization"), "UI"), self.on_ui_reload)
-        self.settings._add(ComboSetting("controlsmode", _("Standard"), (_("Standard"), _("Mini"), ), _("Controls mode"), _("Standard controls include all controls needed for printer setup and calibration, while Mini controls are limited to the ones needed for daily printing"), "UI"), self.on_ui_reload)
+        self.settings._add(ComboSetting("controlsmode", "Standard",
+                                        {"Standard": _("Standard"), "Mini": _("Mini")},
+                                        _("Controls mode"), _("Standard controls include all controls needed for printer setup and calibration, while Mini controls are limited to the ones needed for daily printing"), "UI"), self.on_ui_reload)
         self.settings._add(BooleanSetting("slic3rintegration", False, _("Enable Slic3r integration"), _("Add a menu to select Slic3r profiles directly from Pronterface"), "UI"), self.on_ui_reload)
         self.settings._add(BooleanSetting("slic3rupdate", False, _("Update Slic3r default presets"), _("When selecting a profile in Slic3r integration menu, also save it as the default Slic3r preset"), "UI"))
-        self.settings._add(ComboSetting("mainviz", "3D", ("2D", "3D", _("None")), _("Main visualization"), _("Select visualization for main window."), "Viewer", 4*get_space('settings')), self.on_ui_reload)
+        self.settings._add(ComboSetting("mainviz", "3D",
+                                        {"2D": "2D", "3D": "3D", "None": _("None")},
+                                        _("Main visualization"), _("Select visualization for main window."), "Viewer", 4*get_space('settings')), self.on_ui_reload)
         self.settings._add(BooleanSetting("viz3d", False, _("Use 3D in GCode viewer window"), _("Use 3D mode instead of 2D layered mode in the visualization window"), "Viewer"), self.on_ui_reload)
         self.settings._add(StaticTextSetting("separator_3d_viewer", _("3D viewer options"), "", group = "Viewer"))
         self.settings._add(BooleanSetting("light3d", False, _("Use a lighter 3D visualization"), _("Use a lighter visualization with simple lines instead of extruded paths for 3D viewer"), "Viewer"), self.on_ui_reload)
@@ -2460,7 +2464,7 @@ Printrun. If not, see <http://www.gnu.org/licenses/>."""
         topsizer.Add(panel, 1, wx.ALL, get_space('major'))
         ## Group everything vertically
         topsizer.Add(wx.StaticLine(dialog, -1, style = wx.LI_HORIZONTAL), 0, wx.EXPAND)
-        topsizer.Add(dialog.CreateButtonSizer(wx.OK | wx.CANCEL), 0, wx.ALIGN_RIGHT | wx.ALL, get_space('stddlg'))
+        topsizer.Add(ok_cancel_sizer(dialog), 0, wx.ALIGN_RIGHT | wx.ALL, get_space('stddlg'))
         dialog.SetSizer(topsizer)
         topsizer.Fit(dialog)
         dialog.CentreOnParent()
