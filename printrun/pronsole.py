@@ -622,17 +622,23 @@ Disables all heaters upon exit."))
         self.rc_file = rc_file.expanduser().resolve()
         self.log(f"Loading config file '{self.rc_file}'")
         try:
+            # Read the whole file first, so that nothing is applied from a
+            # file that turns out to be damaged halfway
             with self.rc_file.open("r", encoding="utf-8") as rc:
-                for rc_cmd in rc:
-                    if not rc_cmd.lstrip().startswith("#"):
-                        logging.debug(rc_cmd.rstrip())
-                        self.onecmd(rc_cmd)
+                rc_cmds = rc.readlines()
+            for rc_cmd in rc_cmds:
+                if not rc_cmd.lstrip().startswith("#"):
+                    logging.debug(rc_cmd.rstrip())
+                    self.onecmd(rc_cmd)
             if hasattr(self, "cur_macro_def"):
                 self.end_macro()
             self.rc_loaded = True
         except EnvironmentError as err:
             self.logError(_("Unable to load configuration file: %s") %
                           str(err)[10:])
+        except UnicodeDecodeError as err:
+            self.logError(_("Unable to load configuration file: %s") %
+                          f"'{self.rc_file}' is damaged ({err})")
         finally:
             self.processing_rc = False
 
