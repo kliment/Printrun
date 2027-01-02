@@ -43,6 +43,16 @@ msgstr ""
 msgid "G-Code Plate Builder"
 msgstr ""
 
+#: printrun\gcodeplater.py:104
+msgid ""
+"3D visualisation failed to open.\n"
+"2D visualisation is unfortunately not yet implemented.\n"
+"Click 'OK' to exit."
+msgstr ""
+"Kan de 3D-weergave niet openen.\n"
+"De 2D-weergave is nog niet beschikbaar.\n"
+"Klik op ‘OK’ om af te sluiten."
+
 #: printrun\gcodeplater.py:207 printrun\gcodeplater.py:248
 msgid "Exported merged G-Codes to %s"
 msgstr ""
@@ -176,6 +186,10 @@ msgstr ""
 msgid "Switch Heated Bed On"
 msgstr ""
 
+#: printrun\gui\controls.py:169
+msgid "user"
+msgstr "handmatig"
+
 #: printrun\gui\controls.py:177
 msgid "Print speed:"
 msgstr ""
@@ -264,6 +278,38 @@ msgstr ""
 #: printrun\gui\graph.py:27
 msgid "Temperature graph"
 msgstr ""
+
+#: printrun\gui\graph.py:172
+msgid "Graph offline"
+msgstr "Grafiek inactief"
+
+#: printrun\gui\graph.py:310
+msgid "Fan"
+msgstr "Ventilator"
+
+#: printrun\gui\graph.py:314
+msgid "Bed"
+msgstr "Bed"
+
+#: printrun\gui\graph.py:318
+msgid "Bed Target"
+msgstr "Doel bed"
+
+#: printrun\gui\graph.py:322
+msgid "Ex0"
+msgstr "E0"
+
+#: printrun\gui\graph.py:326
+msgid "Ex0 Target"
+msgstr "Doel E0"
+
+#: printrun\gui\graph.py:330
+msgid "Ex1"
+msgstr "E1"
+
+#: printrun\gui\graph.py:334
+msgid "Ex1 Target"
+msgstr "Doel E1"
 
 #: printrun\gui\log.py:32
 msgid ""
@@ -383,9 +429,26 @@ msgid ""
 "  layers of loaded file"
 msgstr ""
 
+#: printrun\gui\widgets.py:61
+msgid "Add"
+msgstr "Toevoegen"
+
+#: printrun\gui\widgets.py:61
+msgid "Save"
+msgstr "Opslaan"
+
 #: printrun\gui\widgets.py:72
 msgid "Find..."
 msgstr ""
+
+#: printrun\gui\widgets.py:82
+#, python-format
+msgid "Macro %s"
+msgstr "Macro %s"
+
+#: printrun\gui\widgets.py:155
+msgid "Info!"
+msgstr "Informatie"
 
 #: printrun\gui\widgets.py:182
 #, fuzzy
@@ -575,6 +638,10 @@ msgstr ""
 msgid "Auto Arrange"
 msgstr ""
 
+#: printrun\objectplater.py:57
+msgid "Models"
+msgstr "Modellen"
+
 #: printrun\objectplater.py:59
 msgid "Clear All"
 msgstr ""
@@ -590,6 +657,10 @@ msgstr ""
 #: printrun\objectplater.py:75
 msgid "Put at Center"
 msgstr ""
+
+#: printrun\objectplater.py:80
+msgid "Selection"
+msgstr "Selectie"
 
 #: printrun\objectplater.py:80
 msgid "Delete"
@@ -2048,6 +2119,14 @@ msgstr "uploaden naar SD"
 msgid "SD Print"
 msgstr "Afdruk van SD"
 
+#: printrun\pronterface.py:667
+msgid ""
+"Mousewheel zooms the display\n"
+"Shift / Mousewheel scrolls layers"
+msgstr ""
+"Zoom in en uit met het muiswiel\n"
+"Blader door de lagen met Shift + muiswiel"
+
 #: printrun\pronterface.py:696
 msgid ""
 "Manual move outside of the build volume prevented (see the \"Clamp manual "
@@ -3055,6 +3134,10 @@ msgstr "Standaardinstelling"
 #: printrun\settings.py:40
 msgid "(Control-doubleclick to reset to default value)"
 msgstr ""
+
+#: printrun\settings.py:145
+msgid "Browse"
+msgstr "Bladeren"
 
 #: printrun\settings.py:160
 msgid "Choose Directory..."

@@ -48,6 +48,16 @@ msgstr "GCODE Dateien"
 msgid "G-Code Plate Builder"
 msgstr "G-Code Druckplattenbilder"
 
+#: printrun\gcodeplater.py:104
+msgid ""
+"3D visualisation failed to open.\n"
+"2D visualisation is unfortunately not yet implemented.\n"
+"Click 'OK' to exit."
+msgstr ""
+"Die 3D-Ansicht konnte nicht geöffnet werden.\n"
+"Die 2D-Ansicht ist noch nicht verfügbar.\n"
+"Klicken Sie zum Beenden auf „OK“."
+
 #: printrun\gcodeplater.py:207 printrun\gcodeplater.py:248
 msgid "Exported merged G-Codes to %s"
 msgstr "Exportiere zusammengeführte G-Codes nach %s"
@@ -180,6 +190,10 @@ msgstr "Wählen Sie Temperatur für das beheizte [B]ett"
 msgid "Switch Heated Bed On"
 msgstr "Heizung Druckbett einschalten"
 
+#: printrun\gui\controls.py:169
+msgid "user"
+msgstr "manuell"
+
 #: printrun\gui\controls.py:177
 msgid "Print speed:"
 msgstr "Druckgeschwindigkeit:"
@@ -267,6 +281,38 @@ msgstr "Maximalgeschwindigkeit für Z Achse einstellen (mm/min)"
 #: printrun\gui\graph.py:27
 msgid "Temperature graph"
 msgstr "Temperaturdiagramm"
+
+#: printrun\gui\graph.py:172
+msgid "Graph offline"
+msgstr "Diagramm inaktiv"
+
+#: printrun\gui\graph.py:310
+msgid "Fan"
+msgstr "Lüfter"
+
+#: printrun\gui\graph.py:314
+msgid "Bed"
+msgstr "Druckbett"
+
+#: printrun\gui\graph.py:318
+msgid "Bed Target"
+msgstr "Bett-Soll"
+
+#: printrun\gui\graph.py:322
+msgid "Ex0"
+msgstr "E0"
+
+#: printrun\gui\graph.py:326
+msgid "Ex0 Target"
+msgstr "E0-Soll"
+
+#: printrun\gui\graph.py:330
+msgid "Ex1"
+msgstr "E1"
+
+#: printrun\gui\graph.py:334
+msgid "Ex1 Target"
+msgstr "E1-Soll"
 
 #: printrun\gui\log.py:32
 msgid ""
@@ -387,9 +433,26 @@ msgstr ""
 "Klicken zum Überprüfen / Bearbeiten\n"
 "von Schichten der geladenen Datei"
 
+#: printrun\gui\widgets.py:61
+msgid "Add"
+msgstr "Hinzufügen"
+
+#: printrun\gui\widgets.py:61
+msgid "Save"
+msgstr "Speichern"
+
 #: printrun\gui\widgets.py:72
 msgid "Find..."
 msgstr "Finden..."
+
+#: printrun\gui\widgets.py:82
+#, python-format
+msgid "Macro %s"
+msgstr "Makro %s"
+
+#: printrun\gui\widgets.py:155
+msgid "Info!"
+msgstr "Information"
 
 #: printrun\gui\widgets.py:182
 msgid "No content to search."
@@ -562,6 +625,10 @@ msgstr "+ Modell hinzufügen"
 msgid "Auto Arrange"
 msgstr "Automatisch anordnen"
 
+#: printrun\objectplater.py:57
+msgid "Models"
+msgstr "Modelle"
+
 #: printrun\objectplater.py:59
 msgid "Clear All"
 msgstr "Alles löschen"
@@ -577,6 +644,10 @@ msgstr "Einrasten auf Z = 0"
 #: printrun\objectplater.py:75
 msgid "Put at Center"
 msgstr "In der Mitte platzieren"
+
+#: printrun\objectplater.py:80
+msgid "Selection"
+msgstr "Auswahl"
 
 #: printrun\objectplater.py:80
 msgid "Delete"
@@ -2105,6 +2176,14 @@ msgstr "SD Laden"
 msgid "SD Print"
 msgstr "SD Drucken"
 
+#: printrun\pronterface.py:667
+msgid ""
+"Mousewheel zooms the display\n"
+"Shift / Mousewheel scrolls layers"
+msgstr ""
+"Mausrad zum Zoomen\n"
+"Umschalttaste + Mausrad zum Wechseln der Schicht"
+
 #: printrun\pronterface.py:696
 msgid ""
 "Manual move outside of the build volume prevented (see the \"Clamp manual "
@@ -3132,6 +3211,10 @@ msgstr "Standardwerte: "
 msgid "(Control-doubleclick to reset to default value)"
 msgstr ""
 "(Doppelklick bei gedrückter Ctrl-Taste, um Standardwert wiederherzustellen)"
+
+#: printrun\settings.py:145
+msgid "Browse"
+msgstr "Durchsuchen"
 
 #: printrun\settings.py:160
 msgid "Choose Directory..."

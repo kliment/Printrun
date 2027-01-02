@@ -165,12 +165,19 @@ class Graph(BufferedCanvas):
             self.layoutText(label, 1, label_y, gc)
             gc.DrawText(label, 1, label_y)
 
+        self.gridLabelsRight = max(rect.Right for rect in self.reserved)
         if not self.timer.IsRunning():
             font = wx.Font(14, wx.DEFAULT, wx.NORMAL, wx.BOLD)
             gc.SetFont(font, wx.Colour(3, 4, 4))
-            gc.DrawText("Graph offline",
-                        self.width / 2 - font.GetPointSize() * 3,
-                        self.height / 2 - font.GetPointSize() * 1)
+            label = _("Graph offline")
+            width, height = gc.GetTextExtent(label)[:2]
+            available = self.width - self.gridLabelsRight
+            if width > available > 0:
+                font.SetPointSize(max(1, int(font.GetPointSize() * available / width)))
+                gc.SetFont(font, wx.Colour(3, 4, 4))
+                width, height = gc.GetTextExtent(label)[:2]
+            gc.DrawText(label, self.gridLabelsRight + (available - width) / 2,
+                        (self.height - height) / 2)
 
         # dc.DrawCircle(50, 50, 1)
 
@@ -230,7 +237,10 @@ class Graph(BufferedCanvas):
             # font = wx.Font(8, wx.DEFAULT, wx.NORMAL, wx.NORMAL)
             gc.SetFont(font, wx.Colour(rgba.RGB))
 
-            pos = self.layoutText(text, lastxvalue, lastyvalue, gc)
+            width, height = gc.GetTextExtent(text)[:2]
+            label_y = max(0, min(lastyvalue, self.height - height))
+            pos = self.layoutRect(wx.Rect(int(lastxvalue), int(label_y),
+                                          ceil(width) + 2, ceil(height)))
             gc.DrawText(text, pos.x, pos.y)
 
     def layoutRect(self, rc):
@@ -297,31 +307,31 @@ class Graph(BufferedCanvas):
 
     def drawfanpower(self, dc, gc):
         self.drawtemperature(dc, gc, self.fanpowers,
-                             "Fan", 1, self.root.settings.graph_color_fan)
+                             _("Fan"), 1, self.root.settings.graph_color_fan)
 
     def drawbedtemp(self, dc, gc):
         self.drawtemperature(dc, gc, self.bedtemps,
-                             "Bed", 2, self.root.settings.graph_color_bedtemp)
+                             _("Bed"), 2, self.root.settings.graph_color_bedtemp)
 
     def drawbedtargettemp(self, dc, gc):
         self.drawtemperature(dc, gc, self.bedtargettemps,
-                             "Bed Target", 2, self.root.settings.graph_color_bedtarget)
+                             _("Bed Target"), 2, self.root.settings.graph_color_bedtarget)
 
     def drawextruder0temp(self, dc, gc):
         self.drawtemperature(dc, gc, self.extruder0temps,
-                             "Ex0", 1, self.root.settings.graph_color_ex0temp)
+                             _("Ex0"), 1, self.root.settings.graph_color_ex0temp)
 
     def drawextruder0targettemp(self, dc, gc):
         self.drawtemperature(dc, gc, self.extruder0targettemps,
-                             "Ex0 Target", 2, self.root.settings.graph_color_ex0target)
+                             _("Ex0 Target"), 2, self.root.settings.graph_color_ex0target)
 
     def drawextruder1temp(self, dc, gc):
         self.drawtemperature(dc, gc, self.extruder1temps,
-                             "Ex1", 3, self.root.settings.graph_color_ex1temp)
+                             _("Ex1"), 3, self.root.settings.graph_color_ex1temp)
 
     def drawextruder1targettemp(self, dc, gc):
         self.drawtemperature(dc, gc, self.extruder1targettemps,
-                             "Ex1 Target", 2, self.root.settings.graph_color_ex1target)
+                             _("Ex1 Target"), 2, self.root.settings.graph_color_ex1target)
 
     def SetFanPower(self, value):
         self.fanpowers.pop()
@@ -410,7 +420,6 @@ class Graph(BufferedCanvas):
 
         self.reserved.clear()
         self.drawgrid(dc, gc)
-        self.gridLabelsRight = self.reserved[-1].Right
 
         self.drawbedtargettemp(dc, gc)
         self.drawbedtemp(dc, gc)

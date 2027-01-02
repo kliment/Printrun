@@ -43,6 +43,16 @@ msgstr ""
 msgid "G-Code Plate Builder"
 msgstr ""
 
+#: printrun\gcodeplater.py:104
+msgid ""
+"3D visualisation failed to open.\n"
+"2D visualisation is unfortunately not yet implemented.\n"
+"Click 'OK' to exit."
+msgstr ""
+"Impossibile aprire la vista 3D.\n"
+"La vista 2D non è ancora disponibile.\n"
+"Fai clic su «OK» per uscire."
+
 #: printrun\gcodeplater.py:207 printrun\gcodeplater.py:248
 msgid "Exported merged G-Codes to %s"
 msgstr ""
@@ -178,6 +188,10 @@ msgstr "Ultima temperatura impostata per il letto riscaldato"
 msgid "Switch Heated Bed On"
 msgstr ""
 
+#: printrun\gui\controls.py:169
+msgid "user"
+msgstr "manuale"
+
 #: printrun\gui\controls.py:177
 msgid "Print speed:"
 msgstr ""
@@ -266,6 +280,38 @@ msgstr ""
 #: printrun\gui\graph.py:27
 msgid "Temperature graph"
 msgstr ""
+
+#: printrun\gui\graph.py:172
+msgid "Graph offline"
+msgstr "Grafico inattivo"
+
+#: printrun\gui\graph.py:310
+msgid "Fan"
+msgstr "Ventola"
+
+#: printrun\gui\graph.py:314
+msgid "Bed"
+msgstr "Piano"
+
+#: printrun\gui\graph.py:318
+msgid "Bed Target"
+msgstr "Piano impost."
+
+#: printrun\gui\graph.py:322
+msgid "Ex0"
+msgstr "E0"
+
+#: printrun\gui\graph.py:326
+msgid "Ex0 Target"
+msgstr "E0 impost."
+
+#: printrun\gui\graph.py:330
+msgid "Ex1"
+msgstr "E1"
+
+#: printrun\gui\graph.py:334
+msgid "Ex1 Target"
+msgstr "E1 impost."
 
 #: printrun\gui\log.py:32
 msgid ""
@@ -385,9 +431,26 @@ msgid ""
 "  layers of loaded file"
 msgstr ""
 
+#: printrun\gui\widgets.py:61
+msgid "Add"
+msgstr "Aggiungi"
+
+#: printrun\gui\widgets.py:61
+msgid "Save"
+msgstr "Salva"
+
 #: printrun\gui\widgets.py:72
 msgid "Find..."
 msgstr ""
+
+#: printrun\gui\widgets.py:82
+#, python-format
+msgid "Macro %s"
+msgstr "Macro %s"
+
+#: printrun\gui\widgets.py:155
+msgid "Info!"
+msgstr "Informazioni"
 
 #: printrun\gui\widgets.py:182
 #, fuzzy
@@ -577,6 +640,10 @@ msgstr ""
 msgid "Auto Arrange"
 msgstr ""
 
+#: printrun\objectplater.py:57
+msgid "Models"
+msgstr "Modelli"
+
 #: printrun\objectplater.py:59
 #, fuzzy
 #| msgid "Clear console"
@@ -594,6 +661,10 @@ msgstr ""
 #: printrun\objectplater.py:75
 msgid "Put at Center"
 msgstr ""
+
+#: printrun\objectplater.py:80
+msgid "Selection"
+msgstr "Selezione"
 
 #: printrun\objectplater.py:80
 msgid "Delete"
@@ -2070,6 +2141,14 @@ msgstr "Carica SD"
 msgid "SD Print"
 msgstr "Stampa SD"
 
+#: printrun\pronterface.py:667
+msgid ""
+"Mousewheel zooms the display\n"
+"Shift / Mousewheel scrolls layers"
+msgstr ""
+"Usa la rotellina per ingrandire o ridurre la vista\n"
+"Maiusc + rotellina per scorrere gli strati"
+
 #: printrun\pronterface.py:696
 msgid ""
 "Manual move outside of the build volume prevented (see the \"Clamp manual "
@@ -3098,6 +3177,10 @@ msgstr "Valori di default"
 #: printrun\settings.py:40
 msgid "(Control-doubleclick to reset to default value)"
 msgstr ""
+
+#: printrun\settings.py:145
+msgid "Browse"
+msgstr "Sfoglia"
 
 #: printrun\settings.py:160
 msgid "Choose Directory..."

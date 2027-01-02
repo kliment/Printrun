@@ -17,7 +17,7 @@ import logging
 import os
 import types
 import wx
-from .gui.widgets import get_space
+from .gui.widgets import get_space, ok_cancel_sizer
 from .gui.utils import get_iconbundle
 from .utils import install_locale
 install_locale('pronterface')
@@ -54,7 +54,7 @@ class PlaterPanel(wx.Panel):
                                  col.GetBlue() / 255, 1.0)
 
         menu_sizer = self.menu_sizer = wx.BoxSizer(wx.VERTICAL)
-        list_sizer = wx.StaticBoxSizer(wx.VERTICAL, self, label = "Models")
+        list_sizer = wx.StaticBoxSizer(wx.VERTICAL, self, label = _("Models"))
         # Load button
         loadbutton = wx.Button(self, label = _("+ Add Model"))
         loadbutton.Bind(wx.EVT_BUTTON, self.load)
@@ -77,7 +77,7 @@ class PlaterPanel(wx.Panel):
         h_sizer.Add(exportbutton, 1, wx.EXPAND)
         list_sizer.Add(h_sizer, 0, wx.EXPAND)
 
-        selection_sizer = wx.StaticBoxSizer(wx.VERTICAL, self, label = "Selection")
+        selection_sizer = wx.StaticBoxSizer(wx.VERTICAL, self, label = _("Selection"))
         # Snap to Z = 0 button
         snapbutton = wx.Button(self, label = _("Snap to Zero"))
         snapbutton.Bind(wx.EVT_BUTTON, self.snap)
@@ -141,7 +141,7 @@ class PlaterPanel(wx.Panel):
         self.topsizer.Add(wx.StaticLine(self, -1, style = wx.LI_HORIZONTAL), pos = (1, 0), span = (1, 2), flag = wx.EXPAND)
 
         if callback is not None:
-            self.topsizer.Add(self.CreateButtonSizer(wx.OK | wx.CANCEL), pos = (2, 0), span = (1, 2),
+            self.topsizer.Add(ok_cancel_sizer(self), pos = (2, 0), span = (1, 2),
                               flag = wx.ALIGN_RIGHT | wx.ALL, border = get_space('stddlg'))
             self.Bind(wx.EVT_BUTTON, lambda e: self.done(e, callback), id=wx.ID_OK)
             self.Bind(wx.EVT_BUTTON, lambda e: self.Destroy(), id=wx.ID_CANCEL)

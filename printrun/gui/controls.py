@@ -21,7 +21,7 @@ from .graph import Graph
 from .widgets import TempGauge
 from wx.lib.agw.floatspin import FloatSpin
 
-from .utils import make_button, make_custom_button
+from .utils import make_autosize_button, make_button, make_custom_button
 
 class XYZControlsSizer(wx.GridBagSizer):
 
@@ -130,7 +130,7 @@ def add_extra_controls(self, root, parentpanel, extra_buttons = None, mini_mode 
     # Hotend temp
     add("htemp_label", wx.StaticText(parentpanel, -1, _("Heat:")), flag = wx.ALIGN_CENTER_VERTICAL | wx.ALIGN_RIGHT)
 
-    root.settoff = make_button(parentpanel, _("Off"), lambda e: root.do_settemp("0.0"), _("Switch Hotend Off"), size = (38, -1), style = wx.BU_EXACTFIT)
+    root.settoff = make_autosize_button(parentpanel, _("Off"), lambda e: root.do_settemp("0.0"), _("Switch Hotend Off"))
     root.printerControls.append(root.settoff)
     add("htemp_off", root.settoff)
 
@@ -146,7 +146,7 @@ def add_extra_controls(self, root, parentpanel, extra_buttons = None, mini_mode 
     # Bed temp
     add("btemp_label", wx.StaticText(parentpanel, -1, _("Bed:")), flag = wx.ALIGN_CENTER_VERTICAL | wx.ALIGN_RIGHT)
 
-    root.setboff = make_button(parentpanel, _("Off"), lambda e: root.do_bedtemp("0.0"), _("Switch Heated Bed Off"), size = (38, -1), style = wx.BU_EXACTFIT)
+    root.setboff = make_autosize_button(parentpanel, _("Off"), lambda e: root.do_bedtemp("0.0"), _("Switch Heated Bed Off"))
     root.printerControls.append(root.setboff)
     add("btemp_off", root.setboff)
 
@@ -160,12 +160,15 @@ def add_extra_controls(self, root, parentpanel, extra_buttons = None, mini_mode 
     add("btemp_set", root.setbbtn, flag = wx.EXPAND)
 
     def set_labeled(temp, choices, widget):
-        choices = [(float(p[1]), p[0]) for p in choices.items()]
+        choices = [(float(value), name) for name, value in choices.items()]
         if not next((1 for p in choices if p[0] == temp), False):
             choices.append((temp, 'user'))
 
         choices = sorted(choices)
-        widget.Items = ['%s (%s)'%tl for tl in choices]
+        # Translate only the caption, preserving sort order and the numeric prefix.
+        labels = {"Off": _("Off"), "user": _("user")}
+        widget.Items = ['%s (%s)' % (value, labels.get(name, name)) for value, name in choices]
+        widget.SetMinSize((max(115, widget.GetBestSize().width), -1))
         widget.Selection = next((i for i, tl in enumerate(choices) if tl[0] == temp), -1)
 
     set_labeled(root.settings.last_bed_temperature, root.bedtemps, root.btemp)

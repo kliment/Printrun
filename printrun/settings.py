@@ -142,7 +142,7 @@ class DirSetting(wxSetting):
         self.text_ctrl = wx.TextCtrl(parent, -1, str(self.value))
 
         # Create the browse-button control
-        button = wx.Button(parent, -1, "Browse")
+        button = wx.Button(parent, -1, _("Browse"))
         button.Bind(wx.EVT_BUTTON, self.on_browse)
 
         self.widget = wx.BoxSizer(wx.HORIZONTAL)
@@ -198,20 +198,41 @@ class ColorSetting(wxSetting):
 
 class ComboSetting(wxSetting):
 
+    aliases = None
+
     def __init__(self, name, default, choices, label = None, help = None,
                  group = None, size = 7 * get_space('settings')):
         # size: Default length is set here, can be overwritten on creation.
         super().__init__(name, default, label, help, group)
-        self.choices = choices
+        # A mapping gives read-only choices stable values and localized labels.
+        if isinstance(choices, dict):
+            self.choices = tuple(choices)
+            self.labels = tuple(choices.values())
+            # Older profiles may store the translated label in the current locale.
+            self.aliases = {text: key for key, text in choices.items()
+                            if text not in choices and self.labels.count(text) == 1}
+        else:
+            self.choices = self.labels = choices
         self.size = size
 
     def get_specific_widget(self, parent):
         readonly = isinstance(self.choices, tuple)
         if readonly:
             # wx.Choice drops its list on click, no need to click down arrow
-            self.widget = wx.Choice(parent, -1, choices = self.choices, size = (self.size, -1))
-            self.widget.GetValue = lambda: self.choices[self.widget.Selection]
-            self.widget.SetValue = lambda v: self.widget.SetSelection(self.choices.index(v))
+            self.widget = wx.Choice(parent, -1, choices = self.labels, size = (self.size, -1))
+            if self.aliases:
+                self.widget.SetMinSize((max(self.size, self.widget.GetBestSize().width), -1))
+            # A legacy label from another locale may not match any current choice.
+            def get_value():
+                index = self.widget.Selection
+                return self.value if index == wx.NOT_FOUND else self.choices[index]
+
+            def set_value(value):
+                index = self.choices.index(value) if value in self.choices else wx.NOT_FOUND
+                self.widget.SetSelection(index)
+
+            self.widget.GetValue = get_value
+            self.widget.SetValue = set_value
             self.widget.SetValue(self.value)
         else:
             self.widget = wx.ComboBox(parent, -1, str(self.value), choices = self.choices,
@@ -305,6 +326,9 @@ class StaticTextSetting(wxSetting):
 
     def get_specific_widget(self, parent):
         self.widget = wx.StaticText(parent, -1, self.text)
+        if self.text:
+            # A long note would push the Browse button off the settings page.
+            self.widget.Wrap(20 * get_space('settings'))
         return self.widget
 
 class BuildDimensionsSetting(wxSetting):
@@ -456,6 +480,8 @@ class Settings:
     def _add(self, setting, callback = None,
              alias = None, autocomplete_list = None):
         setattr(self, setting.name, setting)
+        if alias is None and isinstance(setting, ComboSetting) and setting.aliases:
+            alias = lambda: setting.aliases
         if callback:
             setattr(self, "__" + setting.name + "_cb", callback)
         if alias:
